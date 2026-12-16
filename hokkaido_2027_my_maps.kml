@@ -1,0 +1,831 @@
+<?xml version="1.0" encoding="utf-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>2027年7月北海道4人家庭10日自駕遊（花海・四大名湯・道東・札幌）</name>
+    <description>2027/7/20(二)–7/29(四) 10日9夜｜7間精選酒店（4晚溫泉一泊二食＋尾晚札幌市區）＋全數核實景點與零撞定休日餐廳＋Day 1–10 每日路線。
+匯入 Google 我的地圖剛好分為 10 個圖層（上限內），點選各日路線線段即可開啟 Google Maps 即時導航連結！</description>
+    <Style id="icon-hotel">
+      <IconStyle>
+        <color>ff9c27b0</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/lodging.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-onsen">
+      <IconStyle>
+        <color>ff1e63e9</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/lodging.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-spot">
+      <IconStyle>
+        <color>ff50af4c</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-food">
+      <IconStyle>
+        <color>ff0098ff</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/dining.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="icon-airport">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1.1</scale>
+        <Icon>
+          <href>https://maps.google.com/mapfiles/kml/shapes/airports.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="line-day-1">
+      <LineStyle>
+        <color>ff2d5bff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-2">
+      <LineStyle>
+        <color>ff9b27b0</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-3">
+      <LineStyle>
+        <color>ff0098ff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-4">
+      <LineStyle>
+        <color>ff50af4c</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-5">
+      <LineStyle>
+        <color>ffd18802</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-6">
+      <LineStyle>
+        <color>ff889600</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-7">
+      <LineStyle>
+        <color>ffb5513f</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-8">
+      <LineStyle>
+        <color>ff3757c2</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-9">
+      <LineStyle>
+        <color>ff3539e5</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Style id="line-day-10">
+      <LineStyle>
+        <color>ff631ee9</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <Folder>
+      <name>🏨 9晚精選酒店（7間・4晚溫泉一泊二食＋札幌）</name>
+      <Placemark>
+        <name>🏨 N1–N2 富良野｜拉維斯塔富良野之丘 (La Vista Furano Hills)</name>
+        <description>入住：7/20(二)–7/22(四) 連住 2 晚｜含海鮮自助早餐＋免費夜鳴拉麵
+房型：2 間高級雙床房或 1 間 4 人房｜泊車：免費戶外平面場（無限高）
+預估：¥72,000/晚（2 晚 ¥144,000 / HK$6,984）
+
+📍 座標：43.349078, 142.389501</description>
+        <styleUrl>#icon-hotel</styleUrl>
+        <Point>
+          <coordinates>142.389501,43.349078,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>♨️ N3 層雲峽【溫泉 #1】大雪飯店 (Hotel Taisetsu)</name>
+        <description>入住：7/22(四) 1 晚｜★ 一泊二食（100 品自助餐＋40 款酒水暢飲）
+房型：1 間寬敞和洋室或 2 雙床房｜泊車：免費戶外平面 100+ 位（無限高）
+預估：¥96,000（HK$4,656）
+
+📍 座標：43.725371, 142.950766</description>
+        <styleUrl>#icon-onsen</styleUrl>
+        <Point>
+          <coordinates>142.950766,43.725371,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🏨 N4 網走｜天然溫泉 天都之湯 多美迎網走 (Dormy Inn Abashiri)</name>
+        <description>入住：7/23(五) 1 晚｜含鄂霍次克海鮮丼早餐＋夜鳴拉麵
+房型：2 間雙床房｜泊車：¥800/晚（立體限高 2.05m 可入 Noah/Voxy＋48 位平面場）
+步行 3–6 分鐘達「爐端 五十集屋」免酒駕！｜預估：¥44,000（HK$2,134）
+
+📍 座標：44.021856, 144.263361</description>
+        <styleUrl>#icon-hotel</styleUrl>
+        <Point>
+          <coordinates>144.263361,44.021856,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>♨️ N5 知床宇登呂【溫泉 #2】KIKI 知床自然渡假飯店</name>
+        <description>入住：7/24(六) 1 晚｜★ 全包式一泊二食（海鮮烤物自助餐＋酒水＆酒廊任飲）
+房型：1 間 58m² 海景 4 人房（4 張半雙人床）｜泊車：免費平面場（無限高）
+預估：¥132,000（HK$6,402）
+
+📍 座標：44.071429, 145.000363</description>
+        <styleUrl>#icon-onsen</styleUrl>
+        <Point>
+          <coordinates>145.000363,44.071429,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>♨️ N6–N7 阿寒湖【溫泉 #3】阿寒之森鶴雅 (THE FOREST 阿寒)</name>
+        <description>入住：7/25(日)–7/27(二) 連住 2 晚｜N6 ★ 一泊二食（鶴雅自助餐）＋ N7 僅含早 B&amp;B（備註連泊同室）
+可免費接駁浸姊妹旗艦館湖畔露天湯！｜泊車：免費平面場（無限高）
+預估：N6 ¥88,000 + N7 ¥56,000 = ¥144,000（HK$6,984）
+
+📍 座標：43.433574, 144.098726</description>
+        <styleUrl>#icon-onsen</styleUrl>
+        <Point>
+          <coordinates>144.098726,43.433574,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>♨️ N8 十勝川溫泉【溫泉 #4】第一飯店「豆陽亭」</name>
+        <description>入住：7/27(二) 1 晚｜★ 一泊二食（木もれび十勝自助晚餐＋免費酒水暢飲）
+世界珍稀植物性褐碳美人湯（風呂 4.7★）｜泊車：免費平面 100 位（無限高）
+預估：¥96,000（HK$4,656）
+
+📍 座標：42.933125, 143.296942</description>
+        <styleUrl>#icon-onsen</styleUrl>
+        <Point>
+          <coordinates>143.296942,42.933125,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🏨 N9 札幌｜京王廣場酒店札幌 (Keio Plaza Hotel Sapporo)</name>
+        <description>入住：7/28(三) 1 晚｜JR 札幌站西口步行 5 分鐘，含招牌北海道自助早餐
+房型：2 間雙床房（或家庭房）｜泊車：自駕立體車庫 300 位・限高 2.10m 穩入 Noah/Voxy・24h 出入 ¥2,000/晚（車庫入口 43.066818, 141.345422）
+預估：¥52,000（HK$2,522）｜後備：Premier Hotel TSUBAKI / Vessel Campana すすきの
+
+📍 座標：43.06645, 141.34538</description>
+        <styleUrl>#icon-hotel</styleUrl>
+        <Point>
+          <coordinates>141.34538,43.06645,0</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 1 (7/20 二) 新千歲 → 富良野 [2h09m]</name>
+      <Placemark>
+        <name>新千歲機場（取還 Toyota Noah/Voxy）</name>
+        <description>Day 1 16:00 取車（Toyota W2 7–8人車）／Day 10 12:00 滿油還車（212h 按 9 日間計費）。
+國內線 3F：えびそば一幻 / 函太郎迴轉壽司；2F：KINOTOYA 雪糕 / 美瑛選果。
+
+📍 座標：42.787651, 141.681057</description>
+        <styleUrl>#icon-airport</styleUrl>
+        <Point>
+          <coordinates>141.681057,42.787651,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍜 鄉土料理 熊啄木鳥 (くまげら)</name>
+        <description>Day 1 晚餐（7/20 二營業 ✅，週三休）｜La Vista 步行 3–4 分鐘
+招牌：富良野和牛刺身丼、芝士豆腐、山賊鍋｜預算：¥3,000/人
+
+📍 座標：43.345005, 142.391011</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.391011,43.345005,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 1 自駕路線：新千歲機場 → 富良野酒店（127km / 2h09m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=42.787651,141.681057&amp;destination=43.349078,142.389501&amp;travelmode=driving
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-1</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.681057,42.787651,0 142.389501,43.349078,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 2 (7/21 三) 富良野・美瑛花海 [1h40m]</name>
+      <Placemark>
+        <name>🌸 富田農場 (ファーム富田)</name>
+        <description>Day 2（7/21 三無休 ✅）｜08:30–17:00｜免費入場＆免費泊車
+7 月薰衣草全盛花海，建議停留 2 小時。
+
+📍 座標：43.418866, 142.426596</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.426596,43.418866,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍈 富田哈密瓜工房 (とみたメロンハウス)</name>
+        <description>Day 2 小食（7/21 三無休 ✅）｜09:00–17:00｜富田農場旁步行 1 分鐘
+必食 7 月超甜即切富良野赤肉哈密瓜＆雪糕｜預算：¥1,000/人
+
+📍 座標：43.417635, 142.426852</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.426852,43.417635,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🌸 展望花畑 四季彩之丘</name>
+        <description>Day 2（7/21 三無休 ✅）｜08:40–17:00｜入園 ¥800/人・泊車 ¥500
+15 公頃丘陵彩虹花毯，建議停留 1.5 小時。
+
+📍 座標：43.529099, 142.464669</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.464669,43.529099,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍤 洋食與咖啡 純平 (洋食とCafe じゅんぺい)</name>
+        <description>Day 2 午餐（7/21 三營業 ✅，週一休）｜11:00–15:00｜⚠️ 僅收現金/PayPay
+招牌脆炸大蝦丼，強烈建議 10:45 到場登記！免費平面車位｜預算：¥2,000/人
+
+📍 座標：43.589205, 142.46802</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.46802,43.589205,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>☕ Ferme La Terre 美瑛本店</name>
+        <description>Day 2 下午茶｜10:00–17:00｜丘陵木屋景觀配自家美瑛小麥麵包與芝士夾心餅｜免費停車
+
+📍 座標：43.601296, 142.445662</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.445662,43.601296,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>💧 白金青池 (白金青い池)</name>
+        <description>Day 2（7/21 三無休 ✅）｜停車場 07:00–19:00｜入園免費・泊車 ¥1,000（2026/7 新價）
+建議 15:00 後訪避開正午排車高峰。
+
+📍 座標：43.49326, 142.613446</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.613446,43.49326,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>💧 白鬚瀑布 (白ひげの滝)</name>
+        <description>Day 2｜24 小時開放｜免費＆免費泊車（白金觀光中心）｜鈷藍美瑛川懸崖飛瀑。
+
+📍 座標：43.474684, 142.639094</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.639094,43.474684,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🌲 森林精靈露台 (ニングルテラス)</name>
+        <description>Day 2 傍晚可選｜夏期 11:00–19:45/20:45｜免費＆免費泊車｜森林木屋工藝村。
+
+📍 座標：43.323216, 142.356227</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.356227,43.323216,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍛 唯我獨尊 (富良野黑咖哩)</name>
+        <description>Day 2 晚餐（7/21 三營業 ✅，週一休）｜17:00–20:15｜酒店步行 5 分鐘
+招牌自家製煙燻腸黑咖哩，喊暗號「ルールルルー」免費續添咖哩汁！預算：¥2,500/人
+
+📍 座標：43.344932, 142.389431</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.389431,43.344932,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 2 自駕路線：富良野美瑛花海環線（80km / 1h40m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.349078,142.389501&amp;destination=43.349078,142.389501&amp;travelmode=driving&amp;waypoints=43.418866,142.426596|43.529099,142.464669|43.589205,142.46802|43.601296,142.445662|43.49326,142.613446|43.474684,142.639094
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-2</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>142.389501,43.349078,0 142.426596,43.418866,0 142.464669,43.529099,0 142.46802,43.589205,0 142.445662,43.601296,0 142.613446,43.49326,0 142.639094,43.474684,0 142.389501,43.349078,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 3 (7/22 四) 旭山動物園 → 層雲峽 [2h29m]</name>
+      <Placemark>
+        <name>🐻‍❄️ 旭川市旭山動物園</name>
+        <description>Day 3（7/22 四無休 ✅）｜09:30–17:15｜門票 ¥1,000/人・正門/東門免費泊車
+09:30 開門即入看北極熊跳水、海豹圓柱、企鵝隧道（建議 3–3.5 小時）。
+
+📍 座標：43.769078, 142.475947</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.475947,43.769078,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍜 旭川拉麵村（梅光軒／天金／山頭火）</name>
+        <description>Day 3 午餐（7/22 四營業 ✅）｜11:00–20:00｜國道 39 號旁數百免費平面車位
+米芝蓮必比登旭川醬油拉麵｜預算：¥1,400/人
+
+📍 座標：43.781764, 142.414222</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>142.414222,43.781764,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>💧 層雲峽 銀河・流星瀑布</name>
+        <description>Day 3｜全日開放｜免費＆免費泊車（150 位）｜日本瀑布百選夫妻瀑布。
+
+📍 座標：43.717583, 142.974925</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.974925,43.717583,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 3 自駕路線：富良野 → 旭山動物園 → 層雲峽（120km / 2h29m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.349078,142.389501&amp;destination=43.725371,142.950766&amp;travelmode=driving&amp;waypoints=43.769078,142.475947|43.781764,142.414222|43.717583,142.974925
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-3</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>142.389501,43.349078,0 142.475947,43.769078,0 142.414222,43.781764,0 142.974925,43.717583,0 142.950766,43.725371,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 4 (7/23 五) 黑岳纜車 → 網走 [2h50m]</name>
+      <Placemark>
+        <name>🚠 大雪山層雲峽・黑岳纜車</name>
+        <description>Day 4 早上（7/23 五營業 ✅）｜06:00–18:00｜往復 ¥3,600/人（2027/6 新價）
+建議由大雪飯店步行或搭接駁免開車！7 分鐘登 1,300m 展望露台。
+
+📍 座標：43.724256, 142.94691</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>142.94691,43.724256,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍣 迴轉壽司 Toriton 北見三輪店（東三輪4-12-20）</name>
+        <description>Day 4 午餐（7/23 五無休 ✅）｜11:00–22:00｜國道 39 號零繞路、40+ 免費車位
+Toriton 發源地！必食生帆立貝、當造海膽、牡丹蝦｜預算：¥2,800/人
+
+📍 座標：43.797847, 143.861288</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>143.861288,43.797847,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍨 Gelateria Rimo 網走本店</name>
+        <description>Day 4 下午茶（7/23 五營業 ✅，週三休）｜11:00–17:00｜國道 39 號零繞路、免費車位
+世界義式雪糕大賽冠軍！預算：¥600/人
+
+📍 座標：43.956191, 144.21787</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.21787,43.956191,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🏛️ 博物館 網走監獄</name>
+        <description>Day 4（7/23 五營業 ✅）｜09:00–17:00（入館至 16:00）｜門票 ¥1,500/人・免費泊車
+明治時期木造五翼放射狀牢房戶外博物館（1.5–2h）。
+
+📍 座標：43.995669, 144.229204</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.229204,43.995669,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🔥 爐端 五十集屋 (網走海鮮爐端燒)</name>
+        <description>Day 4 晚餐（7/23 五營業 ✅）｜17:30–21:00｜Dormy Inn 步行 6 分鐘免酒駕！
+⚠️ 週五晚極人氣，請提前 2–4 週網上訂座！炭烤喜知次、花魚、大帆立貝｜預算：¥4,800/人
+
+📍 座標：44.020313, 144.266978</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.266978,44.020313,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 4 自駕路線：層雲峽 → 北見 Toriton → 網走監獄 → 網走（138km / 2h50m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.725371,142.950766&amp;destination=44.021856,144.263361&amp;travelmode=driving&amp;waypoints=43.797847,143.861288|43.956191,144.21787|43.995669,144.229204
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-4</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>142.950766,43.725371,0 143.861288,43.797847,0 144.21787,43.956191,0 144.229204,43.995669,0 144.263361,44.021856,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 5 (7/24 六) 網走 → 知床五湖 [2h20m]</name>
+      <Placemark>
+        <name>❄️ 鄂霍次克流冰館 ＆ 天都山展望台</name>
+        <description>Day 5 早上（7/24 六無休 ✅）｜08:30–18:00｜門票 ¥990/人（展望台免費）・免費泊車
+盛夏零下 15℃ 甩濕毛巾結冰＋流冰天使魚（1h）。
+
+📍 座標：44.000549, 144.23952</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.23952,44.000549,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🛣️ 通往天堂之路 (天に続く道)</name>
+        <description>Day 5｜全日開放｜免費｜長達 28 公里筆直延伸至天際的絕景公路。
+
+📍 座標：43.906734, 144.79864</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.79864,43.906734,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>💧 雙美瀑布 (オシンコシンの滝)</name>
+        <description>Day 5｜全日開放｜免費＆免費泊車｜知床八景・日本瀑布百選雙流飛瀑。
+
+📍 座標：44.038139, 144.935279</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.935279,44.038139,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🦀 道之驛 宇登呂・SilieTok 餐廳</name>
+        <description>Day 5 午餐（7/24 六無休 ✅）｜餐廳 10:00–15:00（請 14:15 前入座）｜免費大平面場
+必點 7 月限定「知床產蝦夷馬糞海膽丼」＆三色丼！預算：¥3,200/人
+
+📍 座標：44.069064, 144.990581</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.990581,44.069064,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🐻 世界自然遺產・知床五湖</name>
+        <description>Day 5 下午（7/24 六無休 ✅）｜07:30–18:00｜高架木道免費・泊車 ¥500
+7 月棕熊期：1.6km 電網防熊高架木道自由通行（地上步道 3km 須預約向導團 +¥6,000/人）。
+
+📍 座標：44.124631, 145.08132</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>145.08132,44.124631,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 5 自駕路線：網走 → 流冰館 → 天空之路 → 宇登呂 → 知床五湖（115km / 2h20m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=44.021856,144.263361&amp;destination=44.071429,145.000363&amp;travelmode=driving&amp;waypoints=44.000549,144.23952|43.906734,144.79864|44.038139,144.935279|44.069064,144.990581|44.124631,145.08132
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-5</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>144.263361,44.021856,0 144.23952,44.000549,0 144.79864,43.906734,0 144.935279,44.038139,0 144.990581,44.069064,0 145.08132,44.124631,0 145.000363,44.071429,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 6 (7/25 日) 知床觀光船 → 阿寒湖 [2h34m]</name>
+      <Placemark>
+        <name>🚢 知床觀光船「おーろら」（宇登呂港）</name>
+        <description>Day 6 早上（7/25 日營業 ✅）｜建議搭 09:00/10:00 カムイワッカ航路（1.5h）
+船費 ¥5,000/人（升級ルシャ灣 2h 航路 ¥8,000）｜免費泊車，建議提早預訂！
+
+📍 座標：44.072945, 144.991585</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.991585,44.072945,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍣 海鮮料理 番屋 (宇登呂漁港)</name>
+        <description>Day 6 午餐（7/25 日營業 ✅，週三休）｜11:00–14:00｜免費平面車位
+前漁夫直營豪華海鮮丼、活螺刺身、炭烤鮭魚｜預算：¥3,000/人
+
+📍 座標：44.070454, 145.000622</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>145.000622,44.070454,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍦 道之驛 摩周溫泉（鮮奶雪糕＆免費足湯）</name>
+        <description>Day 6 下午茶（無休 ✅）｜09:00–18:00｜免費大平面場｜人氣「くりーむ童話」雪糕配足湯。
+
+📍 座標：43.492298, 144.447675</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.447675,43.492298,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🏞️ 雙湖台（阿寒橫斷道路）</name>
+        <description>Day 6 順路停靠｜全日開放｜免費＆免費泊車｜遠眺秘境彭托湖・潘托湖。
+
+📍 座標：43.448708, 144.203271</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.203271,43.448708,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 6 自駕路線：宇登呂港 → 番屋 → 摩周道之驛 → 雙湖台 → 阿寒湖（140km / 2h34m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=44.071429,145.000363&amp;destination=43.433574,144.098726&amp;travelmode=driving&amp;waypoints=44.072945,144.991585|44.070454,145.000622|43.492298,144.447675|43.448708,144.203271
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-6</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>145.000363,44.071429,0 144.991585,44.072945,0 145.000622,44.070454,0 144.447675,43.492298,0 144.203271,43.448708,0 144.098726,43.433574,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 7 (7/26 一) 阿寒摩周三湖全日 [2h36m]</name>
+      <Placemark>
+        <name>🚢 阿寒湖遊覽船（綠球藻島）</name>
+        <description>Day 7 早上（7/26 一無休 ✅）｜08:00–16:00 每小時一班｜¥2,700/人（含綠球藻館）
+酒店步行即達！85 分鐘環湖近賞天然巨型綠球藻。
+
+📍 座標：43.434266, 144.099007</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.099007,43.434266,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🪵 阿寒湖愛努村 (アイヌコタン)</name>
+        <description>Day 7 早上（步行可達）｜09:00–21:30｜免費｜北海道最大愛努原住民木雕工藝村。
+
+📍 座標：43.433581, 144.089766</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.089766,43.433581,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍜 弟子屈拉麵 總本店</name>
+        <description>Day 7 午餐（7/26 一營業 ✅，僅元旦休）｜11:00–20:00｜免費 20 車位
+招牌摩周伏流水魚介榨醬油拉麵＆行者蒜煎餃｜預算：¥1,400/人
+
+📍 座標：43.496311, 144.45435</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.45435,43.496311,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🏞️ 摩周湖第一展望台 (カムイテラス)</name>
+        <description>Day 7 下午（7/26 一無休 ✅）｜全日開放（商店 08:30–17:00）｜免費・泊車 ¥500（與硫黃山共通）
+米芝蓮三星世界頂級透明度「摩周藍」火口湖。
+
+📍 座標：43.555933, 144.506931</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.506931,43.555933,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🌋 硫黃山 (アトサヌプリ) ＆ MOKMOK BASE</name>
+        <description>Day 7 下午（7/26 一無休 ✅）｜休息站 08:30–17:00｜用摩周共通券免費泊車
+近賞噴煙活火山口＋現烚硫黃山溫泉蛋！
+
+📍 座標：43.610183, 144.439091</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.439091,43.610183,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>♨️ 屈斜路湖 砂湯</name>
+        <description>Day 7 下午｜全日開放｜免費＆免費泊車｜日本最大火山口湖畔親手挖沙湧天然溫泉足湯！
+
+📍 座標：43.6243, 144.359784</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>144.359784,43.6243,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍶 お食事処 味心 (阿寒湖鄉土料理)</name>
+        <description>Day 7 晚餐（7/26 一營業 ✅，年中無休）｜18:00–21:00｜酒店步行 3 分鐘！
+阿寒湖 4.5★ 口碑第一！必點鹿肉深山丼、炸公魚天婦羅、串燒｜預算：¥3,200/人
+
+📍 座標：43.433486, 144.100072</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>144.100072,43.433486,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 7 自駕路線：阿寒湖 → 弟子屈拉麵 → 摩周湖 → 硫黃山 → 砂湯 → 阿寒湖（133km / 2h36m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.433574,144.098726&amp;destination=43.433574,144.098726&amp;travelmode=driving&amp;waypoints=43.496311,144.45435|43.555933,144.506931|43.610183,144.439091|43.6243,144.359784
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-7</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>144.098726,43.433574,0 144.45435,43.496311,0 144.506931,43.555933,0 144.439091,43.610183,0 144.359784,43.6243,0 144.098726,43.433574,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 8 (7/27 二) 遠內多湖 → 帶廣 → 十勝川 [2h48m]</name>
+      <Placemark>
+        <name>🏞️ 遠內多湖 (五色沼・オンネトー)</name>
+        <description>Day 8 早上（7/27 二無休 ✅）｜全日開放｜免費＆免費泊車｜幻變五色秘境湖泊倒映雌阿寒岳。
+
+📍 座標：43.383681, 143.967073</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>143.967073,43.383681,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍰 柳月 Sweetpia Garden ＆ 道之驛音更</name>
+        <description>Day 8 順停（7/27 二無休 ✅）｜09:00–18:00｜音更帶廣 IC 旁 2 分鐘免費大平面場
+必食黃豆粉年輪軟雪糕＆買三方六手信。
+
+📍 座標：42.974628, 143.178674</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>143.178674,42.974628,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🥩 豚丼之頓田 (ぶた丼のとん田)</name>
+        <description>Day 8 午餐（7/27 二無休 ✅）｜11:00–18:00｜免費 21 個平面車位（⚠️ 僅收現金）
+十勝炭火五花腩／里脊雙拼豚丼｜預算：¥1,400/人
+
+📍 座標：42.913945, 143.223508</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>143.223508,42.913945,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍓 六花亭 帶廣本店（1F 売店 ＋ 2F 喫茶室）</name>
+        <description>Day 8 下午茶（7/27 二 1F/2F 全開 ✅，2F 週三休）｜喫茶室 11:00–16:30｜免費 19 車位
+必食 3 小時賞味現擠酥脆批＆熱鬆餅！
+
+📍 座標：42.922195, 143.202194</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>143.202194,42.922195,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🌲 真鍋庭園 (帶廣)</name>
+        <description>Day 8 下午（7/27 二無休 ✅）｜08:30–17:30｜門票 ¥1,200/人・免費泊車
+日本唯一針葉樹童話庭園（常見松鼠）；若想 16:30 早抵溫泉可改訪飯店旁免費十勝之丘花時計。
+
+📍 座標：42.883626, 143.204294</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>143.204294,42.883626,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 8 自駕路線：阿寒湖 → 遠內多湖 → 音更柳月 → 帶廣 → 十勝川溫泉（143km / 2h48m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.433574,144.098726&amp;destination=42.933125,143.296942&amp;travelmode=driving&amp;waypoints=43.383681,143.967073|42.974628,143.178674|42.913945,143.223508|42.922195,143.202194|42.883626,143.204294
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-8</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>144.098726,43.433574,0 143.967073,43.383681,0 143.178674,42.974628,0 143.223508,42.913945,0 143.202194,42.922195,0 143.204294,42.883626,0 143.296942,42.933125,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Day 9–10 (7/28–29) 札幌美食購物 → 新千歲還車</name>
+      <Placemark>
+        <name>🏛️ 北海道廳舊本廳舍（赤れんが庁舎・2025/7 重開）</name>
+        <description>Day 9 下午（7/28 三營業 ✅，08:45–21:00）｜京王廣場酒店步行 4 分鐘
+2025 年 7 月完成大修重開！庭園＆1F 免費，可順步逛大通公園與狸小路商店街。
+
+📍 座標：43.063941, 141.347961</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>141.347961,43.063941,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍛 Soup Curry Suage+ 本店（札幌湯咖哩）</name>
+        <description>Day 9 午餐（7/28 三營業 ✅，11:30–21:00 無休）｜⚠️ 本店僅收現金/PayPay
+若想離酒店更近，可步行 4 分鐘至 miredo 2F「Suage4」（11:00–20:30 無休）！預算：¥2,000/人
+
+📍 座標：43.055745, 141.351269</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>141.351269,43.055745,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🐟 海味 はちきょう 本店（薄野海鮮居酒屋）</name>
+        <description>Day 9 晚餐（7/28 三營業 ✅，18:00–24:00 無休）｜車泊酒店搭地鐵/步行免酒駕！
+招牌滿溢三文魚籽丼「つっこ飯」＆炭烤花魚｜⚠️ 務必提前 2–4 週網上訂座！預算：¥5,000/人
+
+📍 座標：43.056294, 141.353964</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>141.353964,43.056294,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🦀 札幌場外市場・海鮮食堂 北のグルメ亭</name>
+        <description>Day 10 早上（7/29 四無休 ✅，07:00–15:00）｜專用免費平面車位
+採購現蒸毛蟹／帝王蟹／夕張哈密瓜手信，亦可即食海鮮丼。
+
+📍 座標：43.070719, 141.320067</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>141.320067,43.070719,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🛍️ 三井 Outlet Park 札幌北廣島</name>
+        <description>Day 10 上午（7/29 四無休 ✅，10:00–20:00）｜巨型免費平面車位
+距新千歲機場僅 30 分鐘！最後衝刺掃貨再 12:00 輕鬆滿油還車。
+
+📍 座標：42.970926, 141.471266</description>
+        <styleUrl>#icon-spot</styleUrl>
+        <Point>
+          <coordinates>141.471266,42.970926,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 9 自駕路線：十勝川溫泉 → 道東道（中途可停由仁PA）→ 札幌京王廣場酒店（202km / ~3h05m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=42.933125,143.296942&amp;destination=43.06645,141.34538&amp;travelmode=driving
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-9</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>143.296942,42.933125,0 141.34538,43.06645,0</coordinates>
+        </LineString>
+      </Placemark>
+      <Placemark>
+        <name>🚗 Day 10 自駕路線：札幌酒店 → 場外市場 → 三井 Outlet 北廣島 → 新千歲還車（65km / 1h12m）</name>
+        <description>一鍵開啟 Google Maps 即時駕駛導航（含當日所有途經點）：
+https://www.google.com/maps/dir/?api=1&amp;origin=43.06645,141.34538&amp;destination=42.787651,141.681057&amp;travelmode=driving&amp;waypoints=43.070719,141.320067|42.970926,141.471266
+
+💡 提示：如想在 Google 我的地圖內顯示貼合公路的藍色導航線，可點擊左上角「新增路線」圖示，依序輸入此圖層內標記即可。</description>
+        <styleUrl>#line-day-10</styleUrl>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>141.34538,43.06645,0 141.320067,43.070719,0 141.471266,42.970926,0 141.681057,42.787651,0</coordinates>
+        </LineString>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

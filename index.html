@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 年 7 月北海道 4 人家庭 10 日 9 夜自駕遊完全攻略</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #f8fafc;
+      --foreground: #0f172a;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-foreground: #ffffff;
+      --muted-foreground: #64748b;
+      --success: #16a34a;
+      --warning: #d97706;
+      --chart-1: #3b82f6;
+      --chart-2: #8b5cf6;
+      --chart-3: #10b981;
+      --chart-4: #f59e0b;
+      --chart-5: #ec4899;
+      --chart-6: #06b6d4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0b1120;
+        --foreground: #f1f5f9;
+        --card: #111827;
+        --border: #1f2937;
+        --primary: #3b82f6;
+        --primary-foreground: #ffffff;
+        --muted-foreground: #94a3b8;
+        --success: #4ade80;
+        --warning: #fbbf24;
+        --chart-1: #60a5fa;
+        --chart-2: #a78bfa;
+        --chart-3: #34d399;
+        --chart-4: #fbbf24;
+        --chart-5: #f472b6;
+        --chart-6: #22d3ee;
+      }
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .pill-btn[aria-pressed="true"] {
+      background-color: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <div class="max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6 space-y-5">
+
+    <!-- Header Hero -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-4">
+        <div class="space-y-1.5 min-w-0">
+          <div class="flex flex-wrap items-center gap-2 text-xs">
+            <span class="px-2.5 py-0.5 rounded-full font-medium bg-[var(--primary)] text-[var(--primary-foreground)]">2027/7/20 (二) – 7/29 (四)</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">10 日 9 夜・4 位成人</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">4 晚四大名湯＋尾晚札幌</span>
+            <span class="px-2.5 py-0.5 rounded-full border border-[var(--border)] text-[var(--muted-foreground)]">新千歲機場取還車</span>
+          </div>
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">北海道「道央・道東・札幌」花海與四大名湯 10 日自駕攻略</h1>
+          <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">
+            澳門私家車「易泊飛」海天中轉直飛新千歲（CTS）｜富良野・美瑛花海 → 旭山動物園 → 層雲峽 → 網走 → 知床世界遺產 → 阿寒摩周三湖 → 十勝川褐碳美人湯 → 札幌美食購物 → 新千歲還車（不去函館・不去小樽）
+          </p>
+        </div>
+        <!-- Live Grand Total Card -->
+        <div class="shrink-0 bg-[var(--background)] border border-[var(--border)] rounded-xl p-3.5 sm:min-w-[235px] flex flex-col justify-between">
+          <div class="text-xs text-[var(--muted-foreground)] flex items-center justify-between gap-2">
+            <span>即時全團總預算（4 人）</span>
+            <span class="font-mono text-[var(--muted-foreground)]">¥100=HK$4.85</span>
+          </div>
+          <div id="hero-total" class="text-2xl sm:text-3xl font-bold font-mono tabular-nums mt-1">HK$90,064</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-1 flex items-center justify-between">
+            <span>每位成人</span>
+            <span id="hero-per-person" class="font-mono font-semibold text-[var(--foreground)]">HK$22,516</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick KPI Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-[var(--border)]">
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">總自駕里程 / 日均</div>
+          <div class="text-sm sm:text-base font-bold font-mono mt-0.5">1,263 km · 2h22m</div>
+          <div class="text-xs text-[var(--warning)] mt-0.5">9 天 ≤3h｜D9 ~3h05m（可中停）</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">住宿配置</div>
+          <div class="text-sm sm:text-base font-bold mt-0.5">7 間酒店 / 9 晚</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">8 晚天然溫泉＋尾晚札幌市區</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">避開連假與定休日</div>
+          <div class="text-sm sm:text-base font-bold mt-0.5">7/20 平日出發</div>
+          <div class="text-xs text-[var(--success)] mt-0.5">避開海之日・餐廳零休館 ✅</div>
+        </div>
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3">
+          <div class="text-xs text-[var(--muted-foreground)]">主要省錢位</div>
+          <div class="text-sm sm:text-base font-bold mt-0.5">不買 HEP + 退稅</div>
+          <div class="text-xs text-[var(--muted-foreground)] mt-0.5">省 ¥8,870 ＋ 退 HK$800</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="行程分頁">
+      <button class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition" role="tab" aria-selected="true" data-tab="overview">總覽與預算計算器</button>
+      <button class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition" role="tab" aria-selected="false" data-tab="itinerary">10 日行程・景點與餐飲</button>
+      <button class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition" role="tab" aria-selected="false" data-tab="flights">機票比較與易泊飛</button>
+      <button class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition" role="tab" aria-selected="false" data-tab="hotels">9 晚酒店與四大名湯</button>
+      <button class="tab-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] transition" role="tab" aria-selected="false" data-tab="car-prep">自駕租車與預訂清單</button>
+    </nav>
+
+    <!-- ==================== TAB 1: OVERVIEW & INTERACTIVE BUDGET ==================== -->
+    <section id="tab-overview" class="tab-panel space-y-5">
+
+      <!-- Interactive Budget Simulator -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">互動預算計算器（即時切換方案）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">點選不同航空公司、港澳交通及可選升級體驗，即時重算 10 日 9 夜 4 人與人均總開支（已扣 HK$800 離境稅退稅）。</p>
+          </div>
+          <span class="text-xs font-mono text-[var(--muted-foreground)]">匯率：1 JPY = HK$0.0485</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <!-- Airline Selector -->
+          <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)]">1. 選擇香港↔新千歲直航機票（4 人）</div>
+            <div class="grid grid-cols-1 gap-1.5" id="airline-controls">
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="true" data-airline="cx">
+                <span><strong>國泰航空 CX</strong>（寬體機・1×23kg）</span>
+                <span class="font-mono">HK$26,000</span>
+              </button>
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="false" data-airline="hx">
+                <span><strong>香港航空 HX</strong>（全服務・1×23kg）</span>
+                <span class="font-mono">HK$20,400</span>
+              </button>
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="false" data-airline="hb">
+                <span><strong>大灣區航空 HB</strong>（平價・1×20kg）</span>
+                <span class="font-mono">HK$16,800</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Macao-HKIA Transit Selector -->
+          <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)]">2. 選擇澳門↔香港機場方案（10 日・扣退稅淨額）</div>
+            <div class="grid grid-cols-1 gap-1.5" id="transit-controls">
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="true" data-transit="pnf_std">
+                <span><strong>易泊飛・標準</strong>（已有澳車北上/兩地牌）</span>
+                <span class="font-mono">HK$1,992</span>
+              </button>
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="false" data-transit="pnf_promo">
+                <span><strong>易泊飛・優惠</strong>（若 2027 續推開業優惠）</span>
+                <span class="font-mono">HK$180</span>
+              </button>
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="false" data-transit="pnf_new">
+                <span><strong>易泊飛・純單牌</strong>（首購 1 年內地交強險）</span>
+                <span class="font-mono">HK$3,192</span>
+              </button>
+              <button class="pill-btn text-left px-3 py-2 rounded-lg border border-[var(--border)] text-xs flex justify-between items-center" aria-pressed="false" data-transit="hzmb_bus">
+                <span><strong>金巴＋2 部的士</strong>（免動用私家車）</span>
+                <span class="font-mono">-HK$40</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Optional Upgrades -->
+          <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3.5 space-y-2">
+            <div class="text-xs font-semibold text-[var(--muted-foreground)]">3. 可選深度升級體驗（4 人計）</div>
+            <div class="space-y-2 text-xs">
+              <label class="flex items-start justify-between gap-2 p-2 rounded-lg border border-[var(--border)] cursor-pointer">
+                <span class="flex items-center gap-2">
+                  <input type="checkbox" class="upgrade-chk accent-[var(--primary)]" data-jpy="24000" data-hkd="1164" />
+                  <span><strong>知床五湖地上步道向導團</strong>（3km 大環線）</span>
+                </span>
+                <span class="font-mono shrink-0">+HK$1,164</span>
+              </label>
+              <label class="flex items-start justify-between gap-2 p-2 rounded-lg border border-[var(--border)] cursor-pointer">
+                <span class="flex items-center gap-2">
+                  <input type="checkbox" class="upgrade-chk accent-[var(--primary)]" data-jpy="12000" data-hkd="582" />
+                  <span><strong>知床觀光船升級ルシャ灣</strong>（2h 賞熊航路）</span>
+                </span>
+                <span class="font-mono shrink-0">+HK$582</span>
+              </label>
+              <label class="flex items-start justify-between gap-2 p-2 rounded-lg border border-[var(--border)] cursor-pointer">
+                <span class="flex items-center gap-2">
+                  <input type="checkbox" class="upgrade-chk accent-[var(--primary)]" data-jpy="3600" data-hkd="175" />
+                  <span><strong>黑岳五合目→七合目吊椅</strong>（往復）</span>
+                </span>
+                <span class="font-mono shrink-0">+HK$175</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stacked Budget Bar -->
+        <div class="space-y-2 pt-2">
+          <div class="flex flex-wrap items-center justify-between text-xs gap-2">
+            <span class="font-semibold">預算佔比分佈</span>
+            <span id="budget-jpy-summary" class="font-mono text-[var(--muted-foreground)]">日圓現地開支合計：¥1,234,890 (HK$59,892)</span>
+          </div>
+          <div id="budget-bar" class="w-full h-3.5 rounded-full overflow-hidden flex bg-[var(--background)] border border-[var(--border)]"></div>
+          <div id="budget-legend" class="flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-[var(--muted-foreground)]"></div>
+        </div>
+
+        <!-- Detailed Budget Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm border-collapse min-w-[600px]">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3">預算大項</th>
+                <th class="py-2.5 px-3">明細摘要</th>
+                <th class="py-2.5 px-3 text-right">4 成人 (JPY)</th>
+                <th class="py-2.5 px-3 text-right">4 成人 (HKD)</th>
+                <th class="py-2.5 pl-3 text-right">人均 (HKD)</th>
+              </tr>
+            </thead>
+            <tbody id="budget-table-body" class="divide-y divide-[var(--border)]"></tbody>
+          </table>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">
+          註：不含個人購物手信；建議另預留約 2% 銀行／信用卡外幣兌換差價緩衝（約 HK$1,200）。相較 9 日 8 夜版（HK$84,265），加多 1 日住札幌市區並維持機場還車，全團淨增 <strong>+HK$5,799（人均 +HK$1,450）</strong>。
+        </p>
+      </div>
+
+      <!-- Visual Loop Map + Route Overview -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">順時針「道央・道東・札幌」零回頭路自駕環線圖</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">標示每段核實純車程與 9 晚過夜城鎮（★ 為溫泉旅館一泊二食之夜；尾晚入住札幌市區）</p>
+          </div>
+          <span class="text-xs px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)] font-mono">日均 2h22m・D9 ~3h05m 可中停</span>
+        </div>
+
+        <div class="w-full overflow-x-auto">
+          <svg viewBox="0 0 920 340" class="w-full min-w-[680px] h-auto" role="img" aria-label="北海道10日順時針自駕環線圖">
+            <!-- Soft route loop path -->
+            <path d="M 105 265 L 210 150 L 340 95 L 530 78 L 755 78 L 755 190 L 555 255 L 315 255 L 105 265"
+                  fill="none" stroke="var(--primary)" stroke-width="3" stroke-dasharray="7 5" opacity="0.7" />
+            <!-- Direction / leg labels -->
+            <g font-size="12" fill="var(--muted-foreground)" text-anchor="middle">
+              <text x="142" y="192">D1 · 2h09m</text>
+              <text x="265" y="108">D3 · 2h29m (經旭山)</text>
+              <text x="435" y="65">D4 · 2h50m (國道39)</text>
+              <text x="645" y="65">D5 · 2h20m (含五湖)</text>
+              <text x="820" y="138">D6 · 2h34m</text>
+              <text x="678" y="242">D8 · 2h48m (遠內多湖)</text>
+              <text x="435" y="242">D9 · ~3h05m (經由仁PA)</text>
+              <text x="208" y="242">D10 · 1h12m (Outlet還車)</text>
+            </g>
+
+            <!-- Nodes -->
+            <!-- CTS -->
+            <g transform="translate(105, 265)">
+              <circle r="14" fill="var(--primary)" />
+              <text y="4" font-size="12" fill="var(--primary-foreground)" text-anchor="middle" font-weight="bold">CTS</text>
+              <text y="34" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">新千歲機場</text>
+              <text y="50" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">D1 取車 / D10 還車</text>
+            </g>
+            <!-- Furano -->
+            <g transform="translate(210, 150)">
+              <circle r="11" fill="var(--chart-1)" />
+              <text x="-16" y="-16" font-size="13" fill="var(--foreground)" text-anchor="end" font-weight="bold">富良野・美瑛</text>
+              <text x="-16" y="0" font-size="12" fill="var(--muted-foreground)" text-anchor="end">N1-N2 (2晚)</text>
+            </g>
+            <!-- Sounkyo -->
+            <g transform="translate(340, 95)">
+              <circle r="12" fill="var(--chart-2)" />
+              <text y="-24" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">★ 層雲峽溫泉</text>
+              <text y="-10" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">N3 一泊二食暢飲</text>
+            </g>
+            <!-- Abashiri -->
+            <g transform="translate(530, 78)">
+              <circle r="11" fill="var(--chart-3)" />
+              <text y="28" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">網走市區</text>
+              <text y="44" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">N4 監獄・爐端燒</text>
+            </g>
+            <!-- Shiretoko -->
+            <g transform="translate(755, 78)">
+              <circle r="12" fill="var(--chart-2)" />
+              <text y="-24" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">★ 知床宇登呂溫泉</text>
+              <text y="-10" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">N5 全包一泊二食</text>
+            </g>
+            <!-- Lake Akan -->
+            <g transform="translate(755, 190)">
+              <circle r="12" fill="var(--chart-2)" />
+              <text x="-20" y="4" font-size="13" fill="var(--foreground)" text-anchor="end" font-weight="bold">★ 阿寒湖・道東三湖</text>
+              <text x="-20" y="20" font-size="12" fill="var(--muted-foreground)" text-anchor="end">N6 一泊二食 / N7 B&amp;B</text>
+            </g>
+            <!-- Tokachigawa -->
+            <g transform="translate(555, 255)">
+              <circle r="12" fill="var(--chart-2)" />
+              <text y="34" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">★ 十勝川溫泉・帶廣</text>
+              <text y="50" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">N8 褐碳美人湯暢飲</text>
+            </g>
+            <!-- Sapporo -->
+            <g transform="translate(315, 255)">
+              <circle r="12" fill="var(--chart-4)" />
+              <text y="34" font-size="13" fill="var(--foreground)" text-anchor="middle" font-weight="bold">札幌市區</text>
+              <text y="50" font-size="12" fill="var(--muted-foreground)" text-anchor="middle">N9 湯咖哩・海鮮・購物</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- 2026-2027 Key Alerts -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2 border-t border-[var(--border)] text-xs">
+          <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3 space-y-1">
+            <div class="font-semibold">2026–2027 北海道最新收費與避雷（已全部套用）</div>
+            <ul class="list-disc pl-4 space-y-0.5 text-[var(--muted-foreground)]">
+              <li><strong>黑岳纜車</strong>：2027/6 起大人往復調升至 <strong>¥3,600</strong>。</li>
+              <li><strong>四季彩之丘 / 青池</strong>：四季彩入園 <strong>¥800</strong>；青池泊車 <strong>¥1,000</strong>。</li>
+              <li><strong>北海道廳舊本廳舍（赤れんが庁舎）</strong>：已於 2025/7 完成大修重開，札幌酒店步行 4 分鐘即達。</li>
+              <li><strong>住宿與入湯稅</strong>：已計入 2026/4 起北海道道稅＋5 市町宿泊稅（含札幌 ¥300/人，共 <strong>¥10,800</strong>）及溫泉入湯稅 ¥6,600。</li>
+            </ul>
+          </div>
+          <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-3 space-y-1">
+            <div class="font-semibold">澳門出發新制與 10 日省錢要點</div>
+            <ul class="list-disc pl-4 space-y-0.5 text-[var(--muted-foreground)]">
+              <li><strong>HK$800 離境稅退稅</strong>：離境後 28 日內上 <code>apdtrefund.hk</code> 網上申領（HK$200×4）。</li>
+              <li><strong>澳門國際駕照減價</strong>：2027/1/1 起 DSAT 減至 <strong>MOP 110／本</strong>（一戶通申請）。</li>
+              <li><strong>租車只租 ETC 不買 HEP</strong>：10 日實付過路費 ¥8,500＋卡費 ¥330＝¥8,830，比 10 日 HEP（¥17,700）仍省 <strong>¥8,870</strong>！</li>
+              <li><strong>Day 9 車程提示</strong>：十勝川→札幌市區直開約 3h05–10m，建議中途於<strong>由仁 PA</strong>（約中點）或<strong>三井 Outlet 北廣島</strong>休息拆成兩段。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: 10-DAY ITINERARY, ATTRACTIONS & FOOD ==================== -->
+    <section id="tab-itinerary" class="tab-panel hidden space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">Day 1 – Day 10 每日行程、車程、景點費用與地道美食</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">全數景點與餐廳已逐日核實 2027 年 7 月星期幾「零撞定休日」；第 9 晚入住札幌市區，第 10 天逛場外市場／Outlet 後輕鬆機場還車。</p>
+          </div>
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="day-filter-bar">
+            <button class="pill-btn shrink-0 px-2.5 py-1 rounded-lg border border-[var(--border)] text-xs" aria-pressed="true" data-day="all">全部 10 日</button>
+          </div>
+        </div>
+
+        <div id="itinerary-cards" class="space-y-4"></div>
+      </div>
+
+      <!-- Core Attractions Cost Summary Table -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-3">
+        <h3 class="text-base font-bold">核心景點門票・纜車・觀光船費用總表（4 位成人）</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm border-collapse min-w-[580px]">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-2 pr-3">日次</th>
+                <th class="py-2 px-3">收費景點 / 體驗</th>
+                <th class="py-2 px-3">備註（已核實 2027/7 營業）</th>
+                <th class="py-2 px-3 text-right">每位成人</th>
+                <th class="py-2 px-3 text-right">4 成人 (JPY)</th>
+                <th class="py-2 pl-3 text-right">4 成人 (HKD)</th>
+              </tr>
+            </thead>
+            <tbody id="attractions-table-body" class="divide-y divide-[var(--border)]"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: FLIGHTS & PARK AND FLY ==================== -->
+    <section id="tab-flights" class="tab-panel hidden space-y-5">
+      <!-- Direct Flight Comparison -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div>
+          <h2 class="text-base sm:text-lg font-bold">香港（HKG）↔ 新千歲（CTS）直航機票與海天中轉櫃檯比較</h2>
+          <p class="text-xs text-[var(--muted-foreground)] mt-1">
+            註：香港快運（HK Express, UO）現時<strong>並無</strong>香港↔新千歲直航。以下 3 間直航航司<strong>全部參與海天中轉大樓聯運</strong>，易泊飛旅客免入境香港，直接在海天中轉大樓託運行李後乘 APM 往 T1 登機。
+          </p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm border-collapse min-w-[680px]">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-2.5 pr-3">航空公司</th>
+                <th class="py-2.5 px-3">2027 夏季參考班次（去 7/20・回 7/29）</th>
+                <th class="py-2.5 px-3">行李配額</th>
+                <th class="py-2.5 px-3">海天中轉大樓 Check-in 核實</th>
+                <th class="py-2.5 pl-3 text-right">預估來回含稅（每人 / 4人）</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]">
+              <tr>
+                <td class="py-3 pr-3 font-semibold">國泰航空 (CX)<br><span class="text-xs font-normal text-[var(--primary)]">★ 推薦基準・寬體機</span></td>
+                <td class="py-3 px-3">去 <strong>CX580</strong> 09:10–09:15 → 14:50<br>回 <strong>CX581</strong> 16:05 → 20:35–20:55</td>
+                <td class="py-3 px-3">手提 7kg<br>Light <strong>1×23kg</strong></td>
+                <td class="py-3 px-3"><span class="text-[var(--success)] font-medium">✅ 充裕可行</span><br><span class="text-xs text-[var(--muted-foreground)]">設專屬值機櫃檯；無上游預辦最少 110–120m（06:15 抵停車場）。行前致電 2181 8888 確認開櫃時刻。</span></td>
+                <td class="py-3 pl-3 text-right font-mono">HK$6,500<br><strong>HK$26,000</strong></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-semibold">香港航空 (HX)<br><span class="text-xs font-normal text-[var(--muted-foreground)]">全服務性價比</span></td>
+                <td class="py-3 px-3">去 <strong>HX690</strong> 08:30–09:15 → 14:20–15:00<br>回 <strong>HX691</strong> 15:20–15:55 → 20:40–20:50</td>
+                <td class="py-3 px-3">手提 7kg<br>Value <strong>1×23kg</strong><br><span class="text-xs text-[var(--warning)]">勿誤買 Basic 0kg</span></td>
+                <td class="py-3 px-3"><span class="text-[var(--success)] font-medium">✅ 可行（09:00+ 較佳）</span><br><span class="text-xs text-[var(--muted-foreground)]">參與海天聯運（最少 110m）；若班表定於 08:30 則需 05:30 抵場，較緊湊。</span></td>
+                <td class="py-3 pl-3 text-right font-mono">HK$5,100<br><strong>HK$20,400</strong></td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-3 font-semibold">大灣區航空 (HB)<br><span class="text-xs font-normal text-[var(--muted-foreground)]">平價直航</span></td>
+                <td class="py-3 px-3">去 <strong>HB880</strong> 09:05–09:15 → 14:50–15:00<br>回 <strong>HB881</strong> 16:00 → 20:35–21:05</td>
+                <td class="py-3 px-3">手提 7kg<br>含寄艙 <strong>1×20kg</strong><br><span class="text-xs text-[var(--warning)]">Promo 為 0kg</span></td>
+                <td class="py-3 px-3"><span class="text-[var(--success)] font-medium">✅ 100% 明確合資格</span><br><span class="text-xs text-[var(--muted-foreground)]">官網明確公佈海天櫃檯 <strong>05:30–22:00</strong>，最少 110m（適用 07:20 後航班）。</span></td>
+                <td class="py-3 pl-3 text-right font-mono">HK$4,200<br><strong>HK$16,800</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Park & Fly Outbound / Return Timelines -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-bold">去程「易泊飛」實戰時間線（7/20 二）</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--background)] border border-[var(--border)]">以 09:15 起飛計</span>
+          </div>
+          <ol class="space-y-2.5 text-xs">
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">05:00</span><span>澳門家中開車出發 → 05:20 港珠澳大橋澳門口岸出境 → 主橋繳 ¥150。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">06:10</span><span>抵香港口岸<strong>靠最右線</strong>駛入「易泊飛」綜合檢查亭（勿誤入市區入境道）→ 自助存車（5–10m）。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">06:25</span><span>服務櫃檯核票領接駁票 → 搭 24h 禁區接駁巴（每 15 分鐘一班，車程 5m）。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">06:45</span><span>抵<strong>海天中轉大樓</strong> → 航司櫃檯辦登機＋託運 4 件大喼 → 過安檢 → <strong>隨即上 <code>apdtrefund.hk</code> 辦 HK$200/人退稅</strong>。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">07:30</span><span>乘 APM 捷運（06:15–23:45，4m）抵 T1 禁區食早餐 → 08:40 從容登機。</span></li>
+          </ol>
+        </div>
+
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-bold">回程「易泊飛」夜間取車時間線（7/29 四）</h3>
+            <span class="text-xs px-2 py-0.5 rounded-full bg-[var(--background)] border border-[var(--border)]">24h 無尾班壓力</span>
+          </div>
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--warning)] text-xs">
+            <strong>⚠️ 回程鐵律：</strong>落機後<strong>切勿入境香港，切勿往行李帶自取行李</strong>！一旦過香港入境關即無法返回 E2 轉機區搭車取車。
+          </div>
+          <ol class="space-y-2 text-xs">
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">20:45</span><span>航班抵港 → 步行往 <strong>T1 5 樓 E2 轉機區易泊飛櫃檯</strong>。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">21:20</span><span>出示預約單、4 人護照及<strong>4 張寄艙行李條存根</strong> → 地勤安排跨區轉運行李至海天中轉大樓。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">21:30–22:25</span><span>乘 APM 往海天認領 4 件行李 → 搭 24h 接駁巴返自動化停車場（實測全程約 1.5–2h）。</span></li>
+            <li class="flex gap-3"><span class="font-mono font-bold shrink-0 w-16 text-[var(--primary)]">22:35</span><span>自助取車（5–10m）→ 22:50 上大橋（繳 ¥150）→ 約 <strong>23:45–00:00</strong> 直抵澳門家門。</span></li>
+          </ol>
+        </div>
+      </div>
+
+      <!-- Park & Fly Cost Comparison + 5 Red Lines -->
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <h3 class="text-base font-bold">易泊飛 10 日泊車費用對比（7/20 06:00 – 7/29 23:00＝233h 實計 10 日）</h3>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm border-collapse min-w-[640px]">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-left text-[var(--muted-foreground)]">
+                <th class="py-2 pr-3">項目（4 位成人）</th>
+                <th class="py-2 px-3 text-right">易泊飛・標準<br>(已有澳車北上/兩地牌)</th>
+                <th class="py-2 px-3 text-right">易泊飛・標準<br>(純單牌首購交強險)</th>
+                <th class="py-2 px-3 text-right">易泊飛・優惠<br>(若2027續有推廣)</th>
+                <th class="py-2 pl-3 text-right">備選：金巴＋2部的士</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)] font-mono">
+              <tr><td class="py-2 pr-3 font-sans">10 日泊車費（首 3 日＋7 日）</td><td class="py-2 px-3 text-right">HK$2,262</td><td class="py-2 px-3 text-right">HK$2,262</td><td class="py-2 px-3 text-right">HK$450</td><td class="py-2 pl-3 text-right">HK$0</td></tr>
+              <tr><td class="py-2 pr-3 font-sans">港珠澳大橋通行費（¥150×2）＋太平易泊保＋油費</td><td class="py-2 px-3 text-right">HK$530</td><td class="py-2 px-3 text-right">HK$530</td><td class="py-2 px-3 text-right">HK$530</td><td class="py-2 pl-3 text-right">—</td></tr>
+              <tr><td class="py-2 pr-3 font-sans">內地 1 年期交強險／等效先認</td><td class="py-2 px-3 text-right">HK$0</td><td class="py-2 px-3 text-right">HK$1,200*</td><td class="py-2 px-3 text-right">HK$0</td><td class="py-2 pl-3 text-right">—</td></tr>
+              <tr><td class="py-2 pr-3 font-sans">金巴＋香港口岸↔T1 的士 2 部來回</td><td class="py-2 px-3 text-right">—</td><td class="py-2 px-3 text-right">—</td><td class="py-2 px-3 text-right">—</td><td class="py-2 pl-3 text-right">HK$760</td></tr>
+              <tr class="text-[var(--success)]"><td class="py-2 pr-3 font-sans font-medium">減：離境稅網上退稅（apdtrefund.hk）</td><td class="py-2 px-3 text-right">-HK$800</td><td class="py-2 px-3 text-right">-HK$800</td><td class="py-2 px-3 text-right">-HK$800</td><td class="py-2 pl-3 text-right">-HK$800</td></tr>
+              <tr class="font-bold bg-[var(--background)]"><td class="py-2.5 pr-3 font-sans">4 人淨支出（人均）</td><td class="py-2.5 px-3 text-right">HK$1,992 ($498)</td><td class="py-2.5 px-3 text-right">HK$3,192 ($798)</td><td class="py-2.5 px-3 text-right">HK$180 ($45)</td><td class="py-2.5 pl-3 text-right">-HK$40 ($0)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 text-xs pt-1">
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)]"><strong>車身尺寸上限</strong><br><span class="text-[var(--muted-foreground)]">長≤5.3m・寬≤2.05m・高≤2.05m，超限拒入不退款。</span></div>
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)]"><strong>單一指定司機</strong><br><span class="text-[var(--muted-foreground)]">去回程須為同一司機，確認後不可換人或換車。</span></div>
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)]"><strong>勿誤選「易泊遊」</strong><br><span class="text-[var(--muted-foreground)]">出國轉機必須選「易泊飛」（易泊遊限7天無海天接駁）。</span></div>
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)]"><strong>付款與延時</strong><br><span class="text-[var(--muted-foreground)]">不支援 MPay；航班延誤須於原離場時間前網上辦延時。</span></div>
+          <div class="p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)]"><strong>7 月颱風封橋</strong><br><span class="text-[var(--muted-foreground)]">強風封橋期間暫停取車，出行前留意大橋官方通告。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: HOTELS & 4 ONSEN ==================== -->
+    <section id="tab-hotels" class="tab-panel hidden space-y-5">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <h2 class="text-base sm:text-lg font-bold">9 晚住宿方案（7 間酒店・4 晚四大名湯一泊二食＋尾晚札幌市區）</h2>
+            <p class="text-xs text-[var(--muted-foreground)]">全數核實適配 7–8 人車 Toyota Noah/Voxy（車高 ~1.90–1.925m），全包 9 朝高質早餐，4 晚溫泉晚餐皆為輕鬆北海道自助餐（3 晚含酒水暢飲），尾晚札幌泊車即步行逛街掃貨。</p>
+          </div>
+          <span class="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-[var(--background)] border border-[var(--border)]">連全稅項：¥725,400 (HK$35,182)</span>
+        </div>
+
+        <div id="hotel-cards" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+        <!-- 2026/2027 Tax Breakdown -->
+        <div class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 text-xs space-y-1.5">
+          <div class="font-semibold">2026/2027 北海道現地稅項明細（已全部計入總預算）</div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[var(--muted-foreground)]">
+            <div><strong>9 晚純房費（含消費稅）</strong>：¥708,000（HK$34,338）</div>
+            <div><strong>宿泊稅（道稅 ¥5,200＋5 市町稅 ¥5,600）</strong>：¥10,800（HK$524）</div>
+            <div><strong>溫泉入湯稅（知床・阿寒 ¥300／餘 ¥150）</strong>：¥6,600（HK$320）</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5: CAR RENTAL & BOOKING CHECKLIST ==================== -->
+    <section id="tab-car-prep" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Car Rental & HEP Comparison -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+          <h2 class="text-base sm:text-lg font-bold">新千歲機場 10 日自駕租車與省錢拆解</h2>
+          <div class="space-y-2 text-xs">
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] flex justify-between items-center gap-2">
+              <div><strong>Toyota W2 7–8 人車（Noah / Voxy）</strong><br><span class="text-[var(--muted-foreground)]">7/20 16:00 取 → 7/29 12:00 還＝212h 按「9 日間」計費省 1 日租（官網會員 5% OFF）</span></div>
+              <div class="text-right font-mono shrink-0"><strong>¥191,650</strong><br><span class="text-[var(--muted-foreground)]">HK$9,295</span></div>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] flex justify-between items-center gap-2">
+              <div><strong>安心 W 全包保險（CDW＋NOC）</strong><br><span class="text-[var(--muted-foreground)]">¥1,650 × 9 日；道東多蝦夷鹿衝出路面，務必將自負額降至 ¥0</span></div>
+              <div class="text-right font-mono shrink-0"><strong>¥14,850</strong><br><span class="text-[var(--muted-foreground)]">HK$720</span></div>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--success)] flex justify-between items-center gap-2">
+              <div><strong>只租 ETC 卡，切勿買 HEP！（仍省 ¥8,870）</strong><br><span class="text-[var(--muted-foreground)]">實付高速 4 段（¥1,900＋¥1,150＋¥4,440＋¥1,010＝¥8,500）＋卡費 ¥330，遠平於 10 日 HEP ¥17,700</span></div>
+              <div class="text-right font-mono shrink-0"><strong>¥8,830</strong><br><span class="text-[var(--muted-foreground)]">HK$428</span></div>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] flex justify-between items-center gap-2">
+              <div><strong>汽油費（Regular ~107 L）</strong><br><span class="text-[var(--muted-foreground)]">1,280 km ÷ 12 km/L × ¥170/L；道東油站多 18–19h 關門，半缸即補油</span></div>
+              <div class="text-right font-mono shrink-0"><strong>¥18,200</strong><br><span class="text-[var(--muted-foreground)]">HK$883</span></div>
+            </div>
+            <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] flex justify-between items-center gap-2">
+              <div><strong>全趟泊車費（景點＋酒店過夜）</strong><br><span class="text-[var(--muted-foreground)]">四季彩 ¥500＋青池 ¥1,000＋知床五湖 ¥500＋摩周 ¥500＋臨停 ¥1,500＋網走 ¥800＋札幌京王廣場 ¥2,000</span></div>
+              <div class="text-right font-mono shrink-0"><strong>¥6,800</strong><br><span class="text-[var(--muted-foreground)]">HK$330</span></div>
+            </div>
+          </div>
+          <div class="flex justify-between items-center pt-2 border-t border-[var(--border)] text-sm font-bold">
+            <span>10 日自駕交通總計（4 人共用 1 車）</span>
+            <span class="font-mono">¥240,330（HK$11,656｜人均 HK$2,914）</span>
+          </div>
+        </div>
+
+        <!-- Interactive Booking Checklist -->
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold">行前預訂黃金時間表（可勾選進度）</h2>
+              <p class="text-xs text-[var(--muted-foreground)]">按 2026 年 12 月至 2027 年 7 月順序排列</p>
+            </div>
+            <span id="checklist-progress" class="text-xs font-mono px-2.5 py-1 rounded-full bg-[var(--background)] border border-[var(--border)]">0 / 10 完成</span>
+          </div>
+          <div id="checklist-items" class="space-y-2 text-xs"></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    const RATE = 0.0485;
+
+    const AIRLINES = {
+      cx: { name: '國泰航空 CX（Light 1×23kg）', hkd: 26000 },
+      hx: { name: '香港航空 HX（Value 1×23kg）', hkd: 20400 },
+      hb: { name: '大灣區航空 HB（含 1×20kg）', hkd: 16800 }
+    };
+
+    const TRANSITS = {
+      pnf_std:   { name: '易泊飛・標準收費（已有澳車北上／兩地牌）', netHkd: 1992 },
+      pnf_promo: { name: '易泊飛・推廣優惠（若 2027 續有優惠）', netHkd: 180 },
+      pnf_new:   { name: '易泊飛・純單牌車（首購 1 年內地交強險）', netHkd: 3192 },
+      hzmb_bus:  { name: '港珠澳金巴＋2 部的士來回（免動用私家車）', netHkd: -40 }
+    };
+
+    const BASE = {
+      hotelsJpy: 725400, hotelsHkd: 35182,
+      carJpy: 240330, carHkd: 11656,
+      attractionsJpy: 67160, attractionsHkd: 3257,
+      foodJpy: 202000, foodHkd: 9797,
+      miscFixedHkd: 2180 // 10日旅保 1320 + eSIM 640 + 2x IDP 220
+    };
+
+    const DAYS = [
+      {
+        day: 1, date: '7/20 (二)', title: '澳門易泊飛 → 新千歲取車 → 富良野',
+        driveMins: 129, driveText: '2h 09m（127 km）', stay: '富良野・La Vista 富良野之丘（N1）',
+        isOnsenDinner: false,
+        spots: [
+          { name: '新千歲機場（CTS）14:50 抵步 → 16:00 取 Toyota Noah/Voxy', fee: '—', note: '道東道占冠 IC 直駛富良野，18:40 抵步（早於 19:08 日落）' }
+        ],
+        meals: {
+          lunch: '機餐／Seicomart 熱廚飯糰輕食（¥2,000）',
+          snack: '—',
+          dinner: '★ 鄉土料理 熊啄木鳥（くまげら，和牛刺身丼；週二開 ✅，步行 3m）｜後備：魚々居酒屋（¥12,000）'
+        },
+        foodJpy: 14000
+      },
+      {
+        day: 2, date: '7/21 (三)', title: '富良野 ＆ 美瑛薰衣草花海・青池全日',
+        driveMins: 100, driveText: '1h 40m（80 km，含旺季車流 ~2h10m）', stay: '富良野・La Vista 富良野之丘（N2 連住）',
+        isOnsenDinner: false,
+        spots: [
+          { name: '富田農場（ファーム富田）', fee: '免費（泊車免費）', note: '08:30–17:00，週三無休 ✅｜7/21 平日避人潮賞滿開薰衣草（2h）' },
+          { name: '展望花畑 四季彩之丘', fee: '¥800/人（4人 ¥3,200）｜泊 ¥500', note: '08:40–17:00，週三無休 ✅｜15 公頃彩虹花毯（1.5h）' },
+          { name: '白金青池 ＆ 白鬚瀑布', fee: '免費｜青池泊 ¥1,000', note: '建議 15:00 後訪避車龍（共 1.5h）' },
+          { name: '美瑛拼布之路 ／ 森林精靈露台', fee: '免費', note: '沿途丘陵名木兜風、傍晚順逛木屋工藝村（1h）' }
+        ],
+        meals: {
+          lunch: '★ 洋食與咖啡 純平（じゅんぺい，脆炸大蝦丼；⚠️ 僅現金/PayPay，10:45 到，週三開 ✅）｜後備：白樺烤羊肉（¥8,000）',
+          snack: '富田哈密瓜工房（即切赤肉哈密瓜）＋ Ferme La Terre 美瑛本店咖啡（¥8,000）',
+          dinner: '★ 唯我獨尊（煙燻腸黑咖哩，喊暗號免費續汁！週三開 ✅）｜後備：富良野 雅屋（¥10,000）'
+        },
+        foodJpy: 26000
+      },
+      {
+        day: 3, date: '7/22 (四)', title: '旭山動物園 → 層雲峽溫泉（溫泉 #1）',
+        driveMins: 149, driveText: '2h 29m（120 km）', stay: '★ 層雲峽溫泉・大雪飯店（N3 一泊二食暢飲）',
+        isOnsenDinner: true,
+        spots: [
+          { name: '旭川市旭山動物園', fee: '¥1,000/人（4人 ¥4,000）｜泊免費', note: '09:30–17:15，週四無休 ✅｜開門即入看北極熊、海豹、企鵝（3–3.5h）' },
+          { name: '層雲峽 銀河・流星瀑布', fee: '免費', note: '日本瀑布百選夫妻飛瀑（30–40m）' }
+        ],
+        meals: {
+          lunch: '★ 旭川拉麵村・梅光軒（醬油拉麵，同場天金/山頭火亦開，數百免費車位）｜後備：青葉總店（¥5,600）',
+          snack: '層雲峽瀑布休息站烤甜粟米／牛乳雪糕（¥2,000）',
+          dinner: '🏨【酒店已包 — 溫泉 #1】大雪飯店 100 品北海道自助餐＋約 40 款酒水免費暢飲（¥0）'
+        },
+        foodJpy: 7600
+      },
+      {
+        day: 4, date: '7/23 (五)', title: '黑岳纜車 → 北見壽司 → 網走監獄・爐端燒',
+        driveMins: 174, driveText: '2h 50–58m（138 km，國道39零繞路貼線 ≤3h）', stay: '網走・多美迎網走（N4）',
+        isOnsenDinner: false,
+        spots: [
+          { name: '大雪山層雲峽・黑岳纜車', fee: '¥3,600/人（4人 ¥14,400・2027/6 新價）', note: '06:00–18:00｜步行或乘飯店接駁免開車，登 1,300m 展望露台（1.5h）' },
+          { name: '博物館 網走監獄', fee: '¥1,500/人（4人 ¥6,000）｜泊免費', note: '09:00–17:00，週五營業 ✅｜國道 39 號零繞路（1.5–2h；⚠️ 當日勿繞能取岬）' }
+        ],
+        meals: {
+          lunch: '★ 迴轉壽司 Toriton 北見三輪／夕陽ヶ丘店（發源地！生帆立貝・海膽，40+免費車位）（¥11,200）',
+          snack: 'Gelateria Rimo 網走本店（國道 39 號順路，世界冠軍義式雪糕；週五開 ✅）（¥2,400）',
+          dinner: '★ 爐端 五十集屋（漁船炭烤喜知次・花魚・帆立貝，步行 6m，建議提前 2–4 週網訂）｜後備：酒菜亭 喜八（¥19,200）'
+        },
+        foodJpy: 32800
+      },
+      {
+        day: 5, date: '7/24 (六)', title: '鄂霍次克流冰館 → 天空之路 → 世界遺產知床五湖（溫泉 #2）',
+        driveMins: 140, driveText: '2h 20m（115 km，含知床五湖來回）', stay: '★ 知床宇登呂・KIKI 知床自然渡假飯店（N5 全包一泊二食）',
+        isOnsenDinner: true,
+        spots: [
+          { name: '鄂霍次克流冰館 ＆ 天都山展望台', fee: '¥990/人（4人 ¥3,960）｜泊免費', note: '08:30–18:00，週六無休 ✅｜盛夏零下 15℃ 甩毛巾結冰（1h）' },
+          { name: '通往天堂之路 ＆ 雙美瀑布', fee: '免費', note: '28km 筆直天際公路＋知床八景雙流氣勢飛瀑（45m）' },
+          { name: '知床五湖（高架木道）', fee: '高架木道免費｜泊 ¥500', note: '07:30–18:00｜1.6km 電網防熊高架木道（可選向導團 +¥6,000/人）' }
+        ],
+        meals: {
+          lunch: '★ 道之驛宇登呂 SilieTok 餐廳（7 月限定蝦夷馬糞海膽丼；10:00–15:00，14:15 前入座）｜後備：波飛沫拉麵（¥12,800）',
+          snack: '知床五湖休息站（越橘＆玫瑰果雙色軟雪糕、鹿肉漢堡；週六開 ✅）（¥2,400）',
+          dinner: '🏨【酒店已包 — 溫泉 #2】KIKI 知床 TREE SIDE BUFFET 海鮮烤物自助餐＋酒水＆酒廊任飲（¥0）'
+        },
+        foodJpy: 15200
+      },
+      {
+        day: 6, date: '7/25 (日)', title: '知床觀光船出海 → 阿寒橫斷道路 → 阿寒湖溫泉（溫泉 #3）',
+        driveMins: 162, driveText: '2h 34–49m（140 km）', stay: '★ 阿寒湖・THE FOREST 阿寒鶴雅（N6 一泊二食）',
+        isOnsenDinner: true,
+        spots: [
+          { name: '知床觀光船「おーろら」（カムイワッカ航路）', fee: '¥5,000/人（4人 ¥20,000）｜泊免費', note: '建議 09:00/10:00 班次（1.5h），海上仰望斷崖瀑布與遠眺野生棕熊' },
+          { name: '雙湖台・雙岳台（阿寒橫斷道路）', fee: '免費', note: '順路停靠 20 分鐘遠眺秘境雙湖與雄・雌阿寒岳' }
+        ],
+        meals: {
+          lunch: '★ 海鮮料理 番屋（宇登呂港，前漁夫直營豪華海鮮丼；週日開 ✅）｜後備：GVO / Bon\'s Home（¥12,000）',
+          snack: '道之驛摩周溫泉「くりーむ童話」鮮奶雪糕配免費足湯（¥2,400）',
+          dinner: '🏨【酒店已包 — 溫泉 #3】THE FOREST 阿寒 鶴雅道東食材現場料理自助晚餐（¥0）'
+        },
+        foodJpy: 14400
+      },
+      {
+        day: 7, date: '7/26 (一)', title: '阿寒摩周道東三湖全日（綠球藻船・摩周藍・硫黃山・屈斜路湖）',
+        driveMins: 162, driveText: '2h 36–48m（133 km）', stay: '阿寒湖・THE FOREST 阿寒鶴雅（N7 僅含早連住）',
+        isOnsenDinner: false,
+        spots: [
+          { name: '阿寒湖遊覽船（含綠球藻島）＋ 愛努村 ＋ ボッケ泥火山', fee: '¥2,700/人（4人 ¥10,800）', note: '全步行 0m 車程！85m 環湖賞巨型綠球藻＋原住民木雕村（3h）' },
+          { name: '摩周湖第一展望台（カムイテラス）', fee: '免費｜泊 ¥500（與硫黃山共通）', note: '米芝蓮三星世界頂級透明度「摩周藍」火口湖（45m）' },
+          { name: '硫黃山 ＆ 屈斜路湖砂湯', fee: '免費（用摩周共通泊車券）', note: '近賞噴煙活火山口＋湖畔親手挖沙湧出天然溫泉足湯（1.5h）' }
+        ],
+        meals: {
+          lunch: '★ 弟子屈拉麵 總本店（魚介榨醬油拉麵，20 個免費車位；週一開 ✅）｜後備：阿寒湖百味庵（¥5,600）',
+          snack: '硫黃山 MOKMOK BASE 溫泉蛋／藍靛果雪糕 ＋ Pan de Pan 阿寒雙子泡芙（¥2,800）',
+          dinner: '★ お食事処 味心（阿寒湖 4.5★！鹿肉深山丼・炸公魚天婦羅；週一開 ✅，步行 3m）｜後備：Poronno / BAR DE PAN（¥12,800）'
+        },
+        foodJpy: 21200
+      },
+      {
+        day: 8, date: '7/27 (二)', title: '遠內多湖 → 帶廣豚丼・六花亭 → 十勝川溫泉（溫泉 #4 褐碳美人湯）',
+        driveMins: 168, driveText: '2h 48m（143 km；加真鍋庭園 2h58m）', stay: '★ 十勝川溫泉・第一飯店「豆陽亭」（N8 一泊二食暢飲）',
+        isOnsenDinner: true,
+        spots: [
+          { name: '遠內多湖（五色沼・オンネトー）', fee: '免費', note: '隨光線幻變藍綠五色之絕美秘境湖泊（45m）' },
+          { name: '柳月 Sweetpia Garden ＆ 道之驛音更', fee: '免費', note: '音更帶廣 IC 旁 2m 零繞路採購三方六與限定雪糕（40m）' },
+          { name: '真鍋庭園（或免費改訪飯店旁十勝之丘花時計）', fee: '¥1,200/人（4人 ¥4,800）｜泊免費', note: '08:30–17:30，週二無休 ✅｜日本唯一針葉樹童話庭園（1.5h）' }
+        ],
+        meals: {
+          lunch: '★ 豚丼之頓田（ぶた丼のとん田，炭火雙拼豚丼；免費 21 車位，週二開 ✅）｜後備：ぱんちょう（¥5,600）',
+          snack: '柳月限定年輪雪糕（¥2,000）＋ 六花亭帶廣本店 1F 酥脆批＆2F 喫茶室熱鬆餅（週二全開 ✅，¥4,800）',
+          dinner: '🏨【酒店已包 — 溫泉 #4】十勝川第一飯店「豆陽亭」木もれび十勝自助晚餐＋免費酒水暢飲（17:00 抵步，¥0）'
+        },
+        foodJpy: 12400
+      },
+      {
+        day: 9, date: '7/28 (三)', title: '十勝川溫泉 → 札幌市區（泊車即步行逛街・湯咖哩・薄野海鮮居酒屋）',
+        driveMins: 185, driveText: '約 3h 05–10m（202 km，道東道直達；建議中停由仁 PA 拆成 2h15m＋50m）', stay: '札幌市區・京王廣場酒店札幌（N9）',
+        isOnsenDinner: false,
+        spots: [
+          { name: '12:30 抵札幌京王廣場酒店泊車寄行李（之後全日步行免開車！）', fee: '泊車 ¥2,000/晚', note: '2.10m 自駕車庫穩入 Noah/Voxy；中途可停由仁 PA 歇腳飲咖啡' },
+          { name: '北海道廳舊本廳舍（赤れんが庁舎・2025/7 重開）', fee: '庭園/1F 免費', note: '08:45–21:00，週三營業 ✅｜酒店步行 4 分鐘，全新翻新紅磚地標（45m）' },
+          { name: '大通公園・狸小路商店街・札幌站百貨地下街', fee: '免費', note: '一站式買齊藥妝、電器、北海道伴手禮與甜品，免拖車位煩惱（2.5–3h）' }
+        ],
+        meals: {
+          lunch: '★ Soup Curry Suage+ 本店（週三 11:30–21:00 無休 ✅，⚠️ 本店僅現金/PayPay）或酒店步行 4m 之 Suage4 miredo 店｜後備：根室花まる（¥8,000）',
+          snack: '札幌市區人氣芭菲／きのとや大通公園店雪糕甜品（¥2,800）',
+          dinner: '★ 海味 はちきょう 本店（薄野海鮮居酒屋！招牌滿溢三文魚籽丼「つっこ飯」；週三無休 ✅，請提前 2–4 週網訂）｜後備：成吉思汗だるま（¥20,000）'
+        },
+        foodJpy: 30800
+      },
+      {
+        day: 10, date: '7/29 (四)', title: '札幌場外市場 → 三井 Outlet 北廣島 → 12:00 新千歲還車 → 返港取車返澳',
+        driveMins: 72, driveText: '1h 12m（65 km，全程超輕鬆）', stay: '直航返港（15:20–16:05 起飛）→ 易泊飛取車返澳',
+        isOnsenDinner: false,
+        spots: [
+          { name: '札幌場外市場・海鮮食堂 北のグルメ亭（可選）', fee: '免費泊車', note: '07:00–15:00 全年無休 ✅｜採購現蒸毛蟹／乾貨／夕張哈密瓜手信（50m）' },
+          { name: '三井 Outlet Park 札幌北廣島', fee: '免費巨型車位', note: '10:00–20:00，週四無休 ✅｜距新千歲僅 30 分鐘，最後掃貨即去還車（1h）' },
+          { name: '12:00 新千歲機場滿油還車（212h 按 9 日間計費！）', fee: '免費', note: '還車後抵國內線航廈食蝦湯拉麵、掃最後手信，15:20–16:05 從容登機' }
+        ],
+        meals: {
+          lunch: '★ 新千歲國內線 3F：えびそば一幻（超人氣蝦湯拉麵）或 美食迴轉壽司 函太郎｜後備：豚丼ドライブインいとう（¥8,800）',
+          snack: '國內線 2F：KINOTOYA 冠軍極上牛乳雪糕＆芝士撻、美瑛選果現烤粟米麵包（¥4,000）',
+          dinner: '回程直航機餐'
+        },
+        foodJpy: 12800
+      }
+    ];
+
+    const ATTRACTIONS = [
+      { day: 'Day 2', name: '展望花畑 四季彩之丘', note: '7–9 月旺季新價（週三無休）', pp: 800 },
+      { day: 'Day 3', name: '旭川市旭山動物園', note: '夏期 09:30–17:15（週四無休）', pp: 1000 },
+      { day: 'Day 4', name: '大雪山層雲峽・黑岳纜車（往復）', note: '2027/6/1 起調升新價（週五營業）', pp: 3600 },
+      { day: 'Day 4', name: '博物館 網走監獄', note: '國指定重要文化財（週五營業）', pp: 1500 },
+      { day: 'Day 5', name: '鄂霍次克流冰館', note: '天都山展望台免費（週六無休）', pp: 990 },
+      { day: 'Day 6', name: '知床觀光船「おーろら」（カムイワッカ航路）', note: '約 1.5 小時海上斷崖與棕熊探索', pp: 5000 },
+      { day: 'Day 7', name: '阿寒湖遊覽船（含綠球藻展示館）', note: '約 85 分鐘環湖（週一無休）', pp: 2700 },
+      { day: 'Day 8', name: '真鍋庭園（或十勝ヒルズ）', note: '7 月旺季價（週二無休）', pp: 1200 }
+    ];
+
+    const HOTELS = [
+      {
+        nights: 'N1–N2 (7/20–21 連住 2 晚)', area: '富良野', tag: '含早・免費私湯',
+        onsenDinner: false,
+        name: '拉維斯塔富良野之丘（La Vista Furano Hills）',
+        highlight: 'JR 富良野站步行 3 分鐘，頂樓天然溫泉＋3 間免費私人貸切風呂，早餐海鮮勝手丼口碑極佳，送夜鳴拉麵。',
+        room: '2 間高級雙床房 (26m²×2) 或 1 間 4 人房 (4 單床)',
+        meal: '僅含自助早餐（2 晚步行外出食富良野名店）',
+        parking: '免費戶外平面場（第 1–6 場，無車高限制）',
+        jpy: '¥72,000 × 2 = ¥144,000', hkd: 'HK$6,984',
+        backup: 'Nozo Hotel（2023 底新開業，設 4 人房＋免費平面場）'
+      },
+      {
+        nights: 'N3 (7/22 四・1 晚)', area: '層雲峽溫泉', tag: '★ 溫泉 #1 一泊二食＋暢飲',
+        onsenDinner: true,
+        name: '層雲峽溫泉 大雪飯店（Hotel Taisetsu）',
+        highlight: '層雲峽最高地勢口碑之冠，擁 3 座大浴場＋2 座峽谷絕景露天風呂，步行／接駁 2 分鐘即達黑岳纜車。',
+        room: '1 間寬敞和洋室（2 西式床＋榻榻米）或 2 間雙床房',
+        meal: '★ 一泊二食（100 品北海道自助餐＋40 款酒水免費暢飲）',
+        parking: '免費戶外平面 100–120 位（無車高限制）',
+        jpy: '¥96,000', hkd: 'HK$4,656',
+        backup: '層雲峽朝陽渡假飯店（北海道自助餐＋免費平面場）'
+      },
+      {
+        nights: 'N4 (7/23 五・1 晚)', area: '網走市區', tag: '含早・步行居酒屋',
+        onsenDinner: false,
+        name: '天然溫泉 天都之湯 多美迎網走（Dormy Inn Abashiri）',
+        highlight: '步行 3–6 分鐘即達「爐端 五十集屋」及多間居酒屋，嘆清酒免開車！頂樓眺望網走川天然溫泉，早餐必吃鄂霍次克海鮮丼。',
+        room: '2 間雙床房（Twin × 2）',
+        meal: '僅含鄂霍次克海鮮自助早餐（送免費夜鳴拉麵）',
+        parking: '¥800／晚（立體限高 2.05m 可入 Noah/Voxy＋48 位平面場）',
+        jpy: '¥44,000', hkd: 'HK$2,134',
+        backup: '網走站前露櫻酒店（免費平面場＋免費早餐）'
+      },
+      {
+        nights: 'N5 (7/24 六・週六 1 晚)', area: '知床宇登呂溫泉', tag: '★ 溫泉 #2 全包式一泊二食',
+        onsenDinner: true,
+        name: 'KIKI 知床自然渡假飯店（KIKI SHIRETOKO）',
+        highlight: 'Google 4.4★ 北歐森林系翻新渡假村，擁 4 種知床特色桑拿，距翌日觀光船碼頭僅 3 分鐘車程。',
+        room: '1 間 58m² 海景 4 人房（4 張半雙人床，每人獨立大床！）',
+        meal: '★ 全包式一泊二食（海鮮烤物自助餐＋晚餐酒水＆大堂酒廊任飲）',
+        parking: '免費戶外平面停車場（無車高限制）',
+        jpy: '¥132,000', hkd: 'HK$6,402',
+        backup: '北辛夷知床渡假飯店（姊妹旗艦館，正對碼頭，約 ¥160–176k）'
+      },
+      {
+        nights: 'N6–N7 (7/25–26 連住 2 晚)', area: '阿寒湖溫泉', tag: '★ 溫泉 #3 N6一泊二食＋N7 B&B',
+        onsenDinner: true,
+        name: '阿寒之森鶴雅渡假飯店（THE FOREST 阿寒）',
+        highlight: '鶴雅集團輕鬆系渡假飯店，可乘免費接駁車享用姊妹旗艦館「阿寒遊久之里 鶴雅」湖畔露天湯＆頂樓展望湯！',
+        room: '2 間湖景／和洋雙床房（分訂 N6 一泊二食＋N7 B&B，備註 連泊・同室希望）',
+        meal: 'N6 ★ 一泊二食（鶴雅道東自助餐）／ N7 僅含早 B&B（外出食味心）',
+        parking: '免費戶外平面場（玄關卸行李後泊入，無車高限制）',
+        jpy: '¥88,000 + ¥56,000 = ¥144,000', hkd: 'HK$6,984',
+        backup: '阿寒遊久之里 鶴雅（旗艦升級約 ¥112–120k/晚）／ 新阿寒飯店'
+      },
+      {
+        nights: 'N8 (7/27 二・1 晚)', area: '十勝川溫泉', tag: '★ 溫泉 #4 褐碳美人湯＋暢飲',
+        onsenDinner: true,
+        name: '十勝川溫泉 第一飯店「豆陽亭」',
+        highlight: '世界珍稀植物性「褐碳美人湯」代表名宿（Jalan 風呂 4.7★、夕食 4.6★），翌日輕鬆上道東道前往札幌市區！',
+        room: '2 間川側和モダン雙床房 (20m²×2) 或 10 疊和室',
+        meal: '★ 一泊二食（木もれび十勝自助晚餐＋生啤紅白酒無酒精免費暢飲）',
+        parking: '免費戶外平面 100 位（無車高限制）',
+        jpy: '¥96,000', hkd: 'HK$4,656',
+        backup: '十勝川溫泉 觀月苑（2026/4 起同為暢飲自助餐）／ 笹井飯店'
+      },
+      {
+        nights: 'N9 (7/28 三・尾晚 1 晚)', area: '札幌市區', tag: '札幌站旁・2.1m 自駕車庫',
+        onsenDinner: false,
+        name: '京王廣場酒店札幌（Keio Plaza Hotel Sapporo）',
+        highlight: 'JR 札幌站西口步行 5 分鐘、赤れんが庁舎步行 4 分鐘！札幌極少數擁 300 位大型 2.1m 自駕立體車庫的老牌名酒店，泊好七人車即可全程步行逛街食海鮮。',
+        room: '2 間雙床房（Twin × 2）或 家庭房',
+        meal: '含口碑極佳之北海道自助早餐（晚餐步行／地鐵往薄野食海鮮）',
+        parking: '¥2,000／晚（相連 5 層自駕車庫 300 位・限高 2.10m 穩入 Noah/Voxy・24h 出入；官網常推免泊車自駕專案）',
+        jpy: '¥52,000', hkd: 'HK$2,522',
+        backup: 'Premier Hotel TSUBAKI 札幌（2.1m 地下車庫 ¥1,000・36m² 大房）／ Vessel Campana すすきの（平面預約車位 ¥1,500）'
+      }
+    ];
+
+    const CHECKLIST = [
+      { period: '2026/12 – 2027/01', text: '鎖定 HKG↔CTS 直航機票（去 7/20・回 7/29；見 CX ≤ HK$6,000 或 HX ≤ HK$4,800 即出手，優選 09:00 後早機）' },
+      { period: '2027/01 上旬', text: '搶訂 4 間熱門溫泉酒店：富良野 La Vista、KIKI 知床海景 4 人房、十勝川第一飯店豆陽亭、THE FOREST 阿寒（備註 連泊同室）' },
+      { period: '2027/01 下旬', text: '鎖定層雲峽大雪飯店、多美迎網走及尾晚「京王廣場酒店札幌」免費取消早鳥方案（可留意免泊車自駕專案）' },
+      { period: '2027/02 – 04', text: '預訂新千歲 Toyota W2 7–8 人車（7/20 16:00 取 → 7/29 12:00 還＝按 9 日間計費）＋ ETC 卡（不勾選 HEP）＋ 安心 W 全保' },
+      { period: '2027/04', text: '預訂 Day 6 早上「知床觀光船おーろら」（如需知床五湖地上步道亦同步預約認定向導團）' },
+      { period: '2027/05 底前', text: '澳門「一戶通」登記「澳門私家車預約使用香港口岸自動化停車場」（純單牌須先買內地交強險）' },
+      { period: '2027/05 – 06', text: '經「一戶通」辦理 2 本澳門國際駕照（2027 新費 MOP 110／本）＋ 買 10 日澳門旅遊保險 ＋ 4 張 Docomo/KDDI eSIM' },
+      { period: '2027/06 初', text: '於 autoparking.hkairport.com 開通易泊飛帳戶（免香港駕照、免驗車）' },
+      { period: '2027/06/20', text: '出發前 30 日開搶易泊飛 7/20 06:00 – 7/29 23:00 車位（選「易泊飛」勿選易泊遊）並加購太平易泊保 HK$40' },
+      { period: '2027/07 初', text: '網上預訂網走「爐端 五十集屋」及札幌「海味 はちきょう」、填妥 Visit Japan Web、致電 2181 8888 確認海天早班開櫃時間' }
+    ];
+
+    let state = { airline: 'cx', transit: 'pnf_std', upgradesJpy: 0, upgradesHkd: 0 };
+
+    function fmt(n) { return n.toLocaleString('en-US'); }
+
+    function updateBudget() {
+      const air = AIRLINES[state.airline];
+      const tr = TRANSITS[state.transit];
+      const miscTotal = BASE.miscFixedHkd + tr.netHkd;
+      const attrJpy = BASE.attractionsJpy + state.upgradesJpy;
+      const attrHkd = BASE.attractionsHkd + state.upgradesHkd;
+      const jpySum = BASE.hotelsJpy + BASE.carJpy + attrJpy + BASE.foodJpy;
+      const jpyHkdSum = BASE.hotelsHkd + BASE.carHkd + attrHkd + BASE.foodHkd;
+      const grandTotal = air.hkd + jpyHkdSum + miscTotal;
+      const perPerson = Math.round(grandTotal / 4);
+
+      document.getElementById('hero-total').textContent = `HK$${fmt(grandTotal)}`;
+      document.getElementById('hero-per-person').textContent = `HK$${fmt(perPerson)}`;
+      document.getElementById('budget-jpy-summary').textContent = `日圓現地開支合計：¥${fmt(jpySum)} (HK$${fmt(jpyHkdSum)})`;
+
+      const rows = [
+        { label: '1. 香港↔新千歲直航機票', detail: air.name, jpy: '—', hkd: air.hkd, color: 'var(--chart-1)' },
+        { label: '2. 9 晚住宿連 2026/2027 全稅項', detail: '7 間酒店（9 早＋4 晚溫泉自助晚餐＋尾晚札幌）＋道/5 市町稅 ¥10,800＋入湯稅 ¥6,600', jpy: `¥${fmt(BASE.hotelsJpy)}`, hkd: BASE.hotelsHkd, color: 'var(--chart-2)' },
+        { label: '3. 10 日自駕交通全包（1 車・按 9 日計）', detail: 'Noah/Voxy 會員價＋安心 W 全保＋ETC 過路費（不買 HEP 省 ¥8,870）＋油費＋全趟泊車 ¥6,800', jpy: `¥${fmt(BASE.carJpy)}`, hkd: BASE.carHkd, color: 'var(--chart-3)' },
+        { label: '4. 景點門票・纜車・觀光船', detail: state.upgradesHkd > 0 ? '核心景點 8 項 ＋ 已勾選深度升級體驗' : '核心景點 8 項（¥16,790 × 4）', jpy: `¥${fmt(attrJpy)}`, hkd: attrHkd, color: 'var(--chart-4)' },
+        { label: '5. 10 日地道餐飲與小食', detail: '外出正餐 ¥151,600（午＋5 晚含札幌海鮮）＋下午茶小食 ¥35,600＋彈性緩衝 ¥14,800', jpy: `¥${fmt(BASE.foodJpy)}`, hkd: BASE.foodHkd, color: 'var(--chart-5)' },
+        { label: '6. 港澳交通、旅保、上網、國際駕照', detail: `${tr.name}（已扣 HK$800 退稅）＋10 日旅保＋eSIM＋2 本澳門國際駕照`, jpy: '—', hkd: miscTotal, color: 'var(--chart-6)' }
+      ];
+
+      document.getElementById('budget-table-body').innerHTML = rows.map(r => `
+        <tr>
+          <td class="py-2.5 pr-3 font-medium">${r.label}</td>
+          <td class="py-2.5 px-3 text-[var(--muted-foreground)]">${r.detail}</td>
+          <td class="py-2.5 px-3 text-right font-mono">${r.jpy}</td>
+          <td class="py-2.5 px-3 text-right font-mono font-semibold">HK$${fmt(r.hkd)}</td>
+          <td class="py-2.5 pl-3 text-right font-mono text-[var(--muted-foreground)]">HK$${fmt(Math.round(r.hkd / 4))}</td>
+        </tr>
+      `).join('') + `
+        <tr class="bg-[var(--background)] font-bold">
+          <td class="py-3 pr-3">全團總預算（4 位成人・10 日 9 夜）</td>
+          <td class="py-3 px-3 text-xs font-normal text-[var(--muted-foreground)]">日圓現地合計 ¥${fmt(jpySum)}（HK$${fmt(jpyHkdSum)}）</td>
+          <td class="py-3 px-3 text-right font-mono">—</td>
+          <td class="py-3 px-3 text-right font-mono text-[var(--primary)]">HK$${fmt(grandTotal)}</td>
+          <td class="py-3 pl-3 text-right font-mono">HK$${fmt(perPerson)}</td>
+        </tr>
+      `;
+
+      const bar = document.getElementById('budget-bar');
+      const legend = document.getElementById('budget-legend');
+      bar.innerHTML = rows.map(r => {
+        const pct = Math.max(2, (r.hkd / grandTotal) * 100);
+        return `<div style="width:${pct}%; background:${r.color};" title="${r.label}: HK$${fmt(r.hkd)} (${pct.toFixed(1)}%)"></div>`;
+      }).join('');
+      legend.innerHTML = rows.map(r => {
+        const pct = ((r.hkd / grandTotal) * 100).toFixed(1);
+        return `<span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full inline-block" style="background:${r.color};"></span>${r.label.replace(/^\d+\.\s*/, '')} ${pct}%</span>`;
+      }).join('');
+    }
+
+    const DAY_NAV_URLS = {
+      1: 'https://www.google.com/maps/dir/?api=1&origin=42.787651,141.681057&destination=43.349078,142.389501&travelmode=driving',
+      2: 'https://www.google.com/maps/dir/?api=1&origin=43.349078,142.389501&destination=43.349078,142.389501&travelmode=driving&waypoints=43.418866,142.426596|43.529099,142.464669|43.589205,142.46802|43.601296,142.445662|43.49326,142.613446|43.474684,142.639094',
+      3: 'https://www.google.com/maps/dir/?api=1&origin=43.349078,142.389501&destination=43.725371,142.950766&travelmode=driving&waypoints=43.769078,142.475947|43.781764,142.414222|43.717583,142.974925',
+      4: 'https://www.google.com/maps/dir/?api=1&origin=43.725371,142.950766&destination=44.021856,144.263361&travelmode=driving&waypoints=43.797847,143.861288|43.956191,144.21787|43.995669,144.229204',
+      5: 'https://www.google.com/maps/dir/?api=1&origin=44.021856,144.263361&destination=44.071429,145.000363&travelmode=driving&waypoints=44.000549,144.23952|43.906734,144.79864|44.038139,144.935279|44.069064,144.990581|44.124631,145.08132',
+      6: 'https://www.google.com/maps/dir/?api=1&origin=44.071429,145.000363&destination=43.433574,144.098726&travelmode=driving&waypoints=44.072945,144.991585|44.070454,145.000622|43.492298,144.447675|43.448708,144.203271',
+      7: 'https://www.google.com/maps/dir/?api=1&origin=43.433574,144.098726&destination=43.433574,144.098726&travelmode=driving&waypoints=43.496311,144.45435|43.555933,144.506931|43.610183,144.439091|43.6243,144.359784',
+      8: 'https://www.google.com/maps/dir/?api=1&origin=43.433574,144.098726&destination=42.933125,143.296942&travelmode=driving&waypoints=43.383681,143.967073|42.974628,143.178674|42.913945,143.223508|42.922195,143.202194|42.883626,143.204294',
+      9: 'https://www.google.com/maps/dir/?api=1&origin=42.933125,143.296942&destination=43.06645,141.34538&travelmode=driving',
+      10: 'https://www.google.com/maps/dir/?api=1&origin=43.06645,141.34538&destination=42.787651,141.681057&travelmode=driving&waypoints=43.070719,141.320067|42.970926,141.471266'
+    };
+
+    function renderItinerary(filterDay = 'all') {
+      const list = filterDay === 'all' ? DAYS : DAYS.filter(d => String(d.day) === String(filterDay));
+      document.getElementById('itinerary-cards').innerHTML = list.map(d => {
+        const drivePct = Math.min(100, Math.round((d.driveMins / 180) * 100));
+        const isOver3h = d.driveMins > 180;
+        const barColor = isOver3h || d.driveMins >= 170 ? 'var(--warning)' : 'var(--success)';
+        const badgeText = isOver3h ? '微超 5m・建議中停由仁 PA ⚠️' : '上限 3h ✅';
+        return `
+          <article class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-[var(--border)]">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2.5 py-0.5 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)]">Day ${d.day} · ${d.date}</span>
+                <h3 class="text-sm sm:text-base font-bold">${d.title}</h3>
+              </div>
+              <div class="flex items-center gap-2">
+                <a href="${DAY_NAV_URLS[d.day]}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg border border-[var(--primary)] text-[var(--primary)] text-xs font-medium hover:opacity-80 transition">📍 Google Maps 導航 ↗</a>
+                <span class="text-xs font-mono text-[var(--muted-foreground)]">餐費：¥${fmt(d.foodJpy)}</span>
+              </div>
+            </div>
+
+            <!-- Driving Meter -->
+            <div class="flex flex-col sm:flex-row sm:items-center gap-2 text-xs">
+              <span class="shrink-0 font-medium">純車程：${d.driveText}</span>
+              <div class="flex-1 h-2 rounded-full bg-[var(--card)] border border-[var(--border)] overflow-hidden">
+                <div class="h-full rounded-full" style="width:${drivePct}%; background:${barColor};"></div>
+              </div>
+              <span class="shrink-0 ${isOver3h ? 'text-[var(--warning)] font-medium' : 'text-[var(--muted-foreground)]'}">${badgeText}</span>
+            </div>
+
+            <!-- Spots -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-3 text-xs">
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--muted-foreground)]">主要景點與收費</div>
+                ${d.spots.map(s => `
+                  <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
+                    <div class="flex justify-between gap-2 font-medium"><span>${s.name}</span><span class="font-mono shrink-0 text-[var(--primary)]">${s.fee}</span></div>
+                    <div class="text-[var(--muted-foreground)] mt-0.5">${s.note}</div>
+                  </div>
+                `).join('')}
+              </div>
+
+              <!-- Meals & Stay -->
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--muted-foreground)]">餐飲安排與住宿</div>
+                <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)] space-y-1.5">
+                  <div><strong>午餐：</strong>${d.meals.lunch}</div>
+                  <div><strong>小食／下午茶：</strong>${d.meals.snack}</div>
+                  <div><strong>晚餐：</strong>${d.meals.dinner}</div>
+                  <div class="pt-1.5 border-t border-[var(--border)] flex items-center justify-between gap-2">
+                    <span><strong>過夜：</strong>${d.stay}</span>
+                    ${d.isOnsenDinner ? '<span class="px-2 py-0.5 rounded-full text-xs bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">一泊二食</span>' : ''}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderAttractionsTable() {
+      const totalPp = ATTRACTIONS.reduce((s, a) => s + a.pp, 0);
+      const total4 = totalPp * 4;
+      document.getElementById('attractions-table-body').innerHTML = ATTRACTIONS.map(a => `
+        <tr>
+          <td class="py-2 pr-3 font-mono">${a.day}</td>
+          <td class="py-2 px-3 font-medium">${a.name}</td>
+          <td class="py-2 px-3 text-[var(--muted-foreground)]">${a.note}</td>
+          <td class="py-2 px-3 text-right font-mono">¥${fmt(a.pp)}</td>
+          <td class="py-2 px-3 text-right font-mono">¥${fmt(a.pp * 4)}</td>
+          <td class="py-2 pl-3 text-right font-mono">HK$${fmt(Math.round(a.pp * 4 * RATE))}</td>
+        </tr>
+      `).join('') + `
+        <tr class="font-bold bg-[var(--background)]">
+          <td colspan="3" class="py-2.5 pr-3">核心景點門票・纜車・觀光船合計</td>
+          <td class="py-2.5 px-3 text-right font-mono">¥${fmt(totalPp)}</td>
+          <td class="py-2.5 px-3 text-right font-mono">¥${fmt(total4)}</td>
+          <td class="py-2.5 pl-3 text-right font-mono text-[var(--primary)]">HK$${fmt(Math.round(total4 * RATE))}</td>
+        </tr>
+      `;
+    }
+
+    function renderHotels() {
+      document.getElementById('hotel-cards').innerHTML = HOTELS.map(h => `
+        <article class="bg-[var(--background)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="font-mono font-semibold text-[var(--muted-foreground)]">${h.nights} · ${h.area}</span>
+              <span class="px-2 py-0.5 rounded-full font-medium ${h.onsenDinner ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border border-[var(--border)] text-[var(--muted-foreground)]'}">${h.tag}</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold">${h.name}</h3>
+            <p class="text-xs text-[var(--muted-foreground)]">${h.highlight}</p>
+            <div class="space-y-1 text-xs pt-1">
+              <div><strong>建議房型：</strong>${h.room}</div>
+              <div><strong>餐食方案：</strong>${h.meal}</div>
+              <div><strong>七人車泊車：</strong>${h.parking}</div>
+              <div class="text-[var(--muted-foreground)]"><strong>後備酒店：</strong>${h.backup}</div>
+            </div>
+          </div>
+          <div class="pt-2.5 border-t border-[var(--border)] flex items-center justify-between text-xs">
+            <span class="text-[var(--muted-foreground)]">4 人預估房費（含消費稅）</span>
+            <span class="font-mono font-bold text-sm">${h.jpy} <span class="text-[var(--primary)]">(${h.hkd})</span></span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklist-items');
+      container.innerHTML = CHECKLIST.map((item, idx) => `
+        <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[var(--background)] border border-[var(--border)] cursor-pointer">
+          <input type="checkbox" class="prep-chk mt-0.5 accent-[var(--primary)]" data-idx="${idx}" />
+          <div class="space-y-0.5">
+            <div class="font-mono font-semibold text-[var(--primary)]">${item.period}</div>
+            <div class="prep-text">${item.text}</div>
+          </div>
+        </label>
+      `).join('');
+
+      container.addEventListener('change', () => {
+        const boxes = [...container.querySelectorAll('.prep-chk')];
+        const done = boxes.filter(b => b.checked).length;
+        document.getElementById('checklist-progress').textContent = `${done} / ${boxes.length} 完成`;
+        boxes.forEach(b => {
+          const txt = b.parentElement.querySelector('.prep-text');
+          txt.style.textDecoration = b.checked ? 'line-through' : 'none';
+          txt.style.opacity = b.checked ? '0.55' : '1';
+        });
+      });
+    }
+
+    // Init Day filter pills
+    const dayBar = document.getElementById('day-filter-bar');
+    DAYS.forEach(d => {
+      const btn = document.createElement('button');
+      btn.className = 'pill-btn shrink-0 px-2.5 py-1 rounded-lg border border-[var(--border)] text-xs';
+      btn.setAttribute('aria-pressed', 'false');
+      btn.dataset.day = d.day;
+      btn.textContent = `D${d.day}`;
+      dayBar.appendChild(btn);
+    });
+    dayBar.addEventListener('click', e => {
+      const btn = e.target.closest('button[data-day]');
+      if (!btn) return;
+      dayBar.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      renderItinerary(btn.dataset.day);
+    });
+
+    // Tab switching
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab-btn').forEach(b => b.setAttribute('aria-selected', 'false'));
+        btn.setAttribute('aria-selected', 'true');
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.tab-panel').forEach(p => {
+          p.classList.toggle('hidden', p.id !== `tab-${target}`);
+        });
+      });
+    });
+
+    // Budget controls
+    document.getElementById('airline-controls').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-airline]');
+      if (!btn) return;
+      document.querySelectorAll('#airline-controls button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      state.airline = btn.dataset.airline;
+      updateBudget();
+    });
+
+    document.getElementById('transit-controls').addEventListener('click', e => {
+      const btn = e.target.closest('button[data-transit]');
+      if (!btn) return;
+      document.querySelectorAll('#transit-controls button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+      btn.setAttribute('aria-pressed', 'true');
+      state.transit = btn.dataset.transit;
+      updateBudget();
+    });
+
+    document.querySelectorAll('.upgrade-chk').forEach(chk => {
+      chk.addEventListener('change', () => {
+        let jpy = 0, hkd = 0;
+        document.querySelectorAll('.upgrade-chk:checked').forEach(c => {
+          jpy += Number(c.dataset.jpy);
+          hkd += Number(c.dataset.hkd);
+        });
+        state.upgradesJpy = jpy;
+        state.upgradesHkd = hkd;
+        updateBudget();
+      });
+    });
+
+    // Initial render
+    updateBudget();
+    renderItinerary('all');
+    renderAttractionsTable();
+    renderHotels();
+    renderChecklist();
+  </script>
+</body>
+</html>
