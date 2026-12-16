@@ -759,8 +759,30 @@ https://www.google.com/maps/dir/?api=1&amp;origin=43.433574,144.098726&amp;desti
         </Point>
       </Placemark>
       <Placemark>
-        <name>🍛 Soup Curry Suage+ 本店（札幌湯咖哩）</name>
-        <description>Day 9 午餐（7/28 三營業 ✅，11:30–21:00 無休）｜⚠️ 本店僅收現金/PayPay
+        <name>🍣 回転寿司 根室花まる 大同生命札幌ビル miredo 店</name>
+        <description>Day 9 午餐【指定必食】（7/28 三無休 ✅，11:00–22:00）｜京王廣場酒店步行 4 分鐘
+亦可步行 5 分鐘往 JR 札幌站 Stellar Place 6F 店；建議抵步即抽飛！預算：¥2,000–2,500/人
+
+📍 座標：43.06488, 141.351894</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>141.351894,43.06488,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🟡 札幌二條市場・どんぶり茶屋（非正餐生海膽小食）</name>
+        <description>Day 9 下午小食（7/28 三無休 ✅，08:00–17:30）｜同場大磯 2・3 號店週三 08:00–15:00 亦營業
+可單點即開北海道生海膽或迷你海膽丼當下午茶小食，免佔一頓正餐！
+
+📍 座標：43.058258, 141.358405</description>
+        <styleUrl>#icon-food</styleUrl>
+        <Point>
+          <coordinates>141.358405,43.058258,0</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>🍛 Soup Curry Suage+ 本店（札幌湯咖哩・替代①）</name>
+        <description>Day 9 午餐替代（7/28 三營業 ✅，11:30–21:00 無休）｜⚠️ 本店僅收現金/PayPay
 若想離酒店更近，可步行 4 分鐘至 miredo 2F「Suage4」（11:00–20:30 無休）！預算：¥2,000/人
 
 📍 座標：43.055745, 141.351269</description>
