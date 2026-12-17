@@ -54,6 +54,22 @@
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .gmap-icon-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      vertical-align: -0.15em;
+      margin-left: 3px;
+      margin-right: 1px;
+      color: var(--primary);
+      opacity: 0.85;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .gmap-icon-link:hover {
+      opacity: 1;
+      transform: scale(1.18);
+    }
   </style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
@@ -953,6 +969,165 @@
       10: 'https://www.google.com/maps/dir/?api=1&origin=43.06645,141.34538&destination=42.787651,141.681057&travelmode=driving&waypoints=43.070719,141.320067|42.970926,141.471266'
     };
 
+    const MAP_PIN_SVG = '<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>';
+
+    const MAP_PLACES = {
+      // Hotels (Primary, Backups & Stay short names)
+      '拉維斯塔富良野之丘（La Vista Furano Hills）': 'ラビスタ富良野ヒルズ 北海道',
+      'La Vista 富良野之丘': 'ラビスタ富良野ヒルズ 北海道',
+      'Nozo Hotel': 'Nozo Hotel Furano',
+      '層雲峽溫泉 大雪飯店（Hotel Taisetsu）': 'ホテル大雪 層雲峡',
+      '大雪飯店': 'ホテル大雪 層雲峡',
+      '層雲峽朝陽渡假飯店': '層雲峡朝陽リゾートホテル',
+      '天然溫泉 天都之湯 多美迎網走（Dormy Inn Abashiri）': 'ドーミーイン網走',
+      '多美迎網走': 'ドーミーイン網走',
+      '網走站前露櫻酒店': 'ホテルルートイン網走駅前',
+      'KIKI 知床自然渡假飯店（KIKI SHIRETOKO）': 'KIKI知床 ナチュラルリゾート',
+      'KIKI 知床自然渡假飯店': 'KIKI知床 ナチュラルリゾート',
+      'KIKI 知床': 'KIKI知床 ナチュラルリゾート',
+      '北辛夷知床渡假飯店': '北こぶし知床 ホテル＆リゾート',
+      '阿寒之森鶴雅渡假飯店（THE FOREST 阿寒）': 'あかんの森鶴雅リゾート 花ゆう香',
+      'THE FOREST 阿寒鶴雅': 'あかんの森鶴雅リゾート 花ゆう香',
+      'THE FOREST 阿寒': 'あかんの森鶴雅リゾート 花ゆう香',
+      '阿寒遊久之里 鶴雅': 'あかん遊久の里 鶴雅',
+      '新阿寒飯店': 'ニュー阿寒ホテル',
+      '十勝川溫泉 第一飯店「豆陽亭」': '十勝川温泉第一ホテル 豆陽亭',
+      '十勝川第一飯店「豆陽亭」': '十勝川温泉第一ホテル 豆陽亭',
+      '第一飯店「豆陽亭」': '十勝川温泉第一ホテル 豆陽亭',
+      '十勝川溫泉 觀月苑': '十勝川温泉 観月苑',
+      '笹井飯店': '十勝川温泉 笹井ホテル',
+      '京王廣場酒店札幌（Keio Plaza Hotel Sapporo）': '京王プラザホテル札幌',
+      '京王廣場酒店札幌': '京王プラザホテル札幌',
+      '札幌京王廣場酒店': '京王プラザホテル札幌',
+      'Premier Hotel TSUBAKI 札幌': 'プレミアホテル-TSUBAKI-札幌',
+      'Vessel Campana すすきの': 'ベッセルホテルカンパーナすすきの',
+
+      // Attractions & Landmarks
+      '新千歲機場（CTS）': '新千歳空港',
+      '新千歲機場': '新千歳空港',
+      '富田農場（ファーム富田）': 'ファーム富田 北海道',
+      '展望花畑 四季彩之丘': '展望花畑 四季彩の丘 美瑛',
+      '白金青池': '白金青い池 美瑛',
+      '白鬚瀑布': '白ひげの滝 美瑛',
+      '美瑛拼布之路': 'パッチワークの路 美瑛',
+      '森林精靈露台': 'ニングルテラス 富良野',
+      '旭川市旭山動物園': '旭川市旭山動物園',
+      '層雲峽 銀河・流星瀑布': '銀河の滝・流星の滝 層雲峡',
+      '大雪山層雲峽・黑岳纜車': '大雪山層雲峡・黒岳ロープウェイ',
+      '博物館 網走監獄': '博物館 網走監獄',
+      '鄂霍次克流冰館': 'オホーツク流氷館 網走',
+      '天都山展望台': '天都山展望台 網走',
+      '通往天堂之路': '天に続く道 斜里',
+      '雙美瀑布': 'オシンコシンの滝 斜里',
+      '知床五湖休息站': '知床五湖パークサービスセンター',
+      '知床五湖': '知床五湖 斜里',
+      '知床觀光船「おーろら」': '知床観光船おーろら ウトロ',
+      '雙湖台・雙岳台': '双湖台 阿寒',
+      '阿寒湖遊覽船': '阿寒観光汽船 阿寒湖',
+      '愛努村': '阿寒湖アイヌコタン',
+      'ボッケ泥火山': 'ボッケ遊歩道 阿寒湖',
+      '摩周湖第一展望台': '摩周湖第一展望台 弟子屈',
+      '硫黃山 MOKMOK BASE': '硫黄山MOKMOKベース 弟子屈',
+      '硫黃山': '硫黄山 アトサヌプリ 弟子屈',
+      '屈斜路湖砂湯': '屈斜路湖 砂湯 弟子屈',
+      '遠內多湖': 'オンネトー 足寄',
+      '柳月 Sweetpia Garden': '柳月スイートピア・ガーデン 音更',
+      '道之驛音更': '道の駅おとふけ なつぞらのふる里',
+      '真鍋庭園': '真鍋庭園 帯広',
+      '十勝ヒルズ': '十勝ヒルズ 幕別',
+      '十勝之丘花時計': '十勝が丘公園 ハナック 音更',
+      '北海道廳舊本廳舍（赤れんが庁舎・2025/7 重開）': '北海道庁旧本庁舎 赤れんが庁舎 札幌',
+      '大通公園': '大通公園 札幌',
+      '札幌二條市場': '札幌二条市場',
+      '二條市場 どんぶり茶屋': 'どんぶり茶屋 さっぽろ二条市場店',
+      '二條市場': '札幌二条市場',
+      '狸小路商店街': '狸小路商店街 札幌',
+      '札幌場外市場・海鮮食堂 北のグルメ亭': '海鮮食堂 北のグルメ亭 札幌場外市場',
+      '札幌場外市場・北のグルメ亭': '海鮮食堂 北のグルメ亭 札幌場外市場',
+      '三井 Outlet Park 札幌北廣島': '三井アウトレットパーク 札幌北広島',
+
+      // Restaurants, Breakfast Alternatives, Cafes & Snacks
+      '鄉土料理 熊啄木鳥': 'くまげら 富良野',
+      '創作海鮮居酒屋 魚々': '創作海鮮居酒屋 魚々 富良野',
+      'らぁめん支那虎': 'らぁめん支那虎 富良野',
+      'RONIN Coffee 富良野': 'RONIN Coffee Furano',
+      '洋食與咖啡 純平': '洋食とCafe じゅんぺい 美瑛',
+      '成吉思汗白樺 富良野店': 'ジンギスカン白樺 富良野店',
+      '道之驛美瑛 丘のくら「小麥食堂」': '道の駅びえい 丘のくら 小麦食堂',
+      'KOERU': '駅の見えるレストラン＆カフェ KOERU 美瑛',
+      '富田哈密瓜工房': 'とみたメロンハウス 中富良野',
+      'Ferme La Terre 美瑛本店': 'フェルム ラ・テール美瑛 本店',
+      '唯我獨尊': '唯我独尊 富良野',
+      '富良野 雅屋': 'まさ屋 富良野',
+      'コメダ珈琲店 旭川店': 'コメダ珈琲店 旭川買物公園通り店',
+      '旭川拉麵村・梅光軒': 'あさひかわラーメン村 梅光軒',
+      '旭川拉麵 青葉總店': '旭川らぅめん青葉 本店',
+      '蜂屋 本店': 'ラーメンの蜂屋 本店 旭川',
+      '迴轉壽司 Toriton 北見三輪／夕陽ヶ丘店': '回転寿しトリトン 三輪店 北見',
+      '道之驛網走 2F キネマ館': '道の駅 流氷街道網走 フードコート キネマ館',
+      '炭燒味覺園 栄町店': '炭焼味覚園 栄町店 北見',
+      'Gelateria Rimo 網走本店': 'ジェラテリア Rimo 網走',
+      '爐端 五十集屋': '炉ばた 五十集屋 網走',
+      '酒菜亭 喜八': '酒菜亭 喜八 網走',
+      '網走啤酒館': '網走ビール館',
+      '網走站 Kitchen Moriya': 'モリヤ商店 網走',
+      '道之驛宇登呂 SilieTok 餐廳': '道の駅 うとろ・シリエトク レストラン',
+      '拉麵 波飛沫': '知床らーめん 波飛沫 ウトロ',
+      '海鮮料理 番屋': '海鮮料理 番屋 ウトロ',
+      'Seicomart 宇登呂店': 'セイコーマート ウトロ店',
+      '道之驛宇登呂': '道の駅 うとろ・シリエトク',
+      '海景餐廳 GVO': 'GVO 知床 ウトロ',
+      "Bon's Home": "Bon's Home ウトロ",
+      '道之驛摩周溫泉': '道の駅 摩周温泉 弟子屈',
+      'Pan de Pan': 'パン・デ・パン 阿寒湖',
+      '弟子屈拉麵 總本店': '弟子屈ラーメン 弟子屈総本店',
+      '阿寒湖 百味庵': '百味庵 阿寒湖',
+      '食堂と喫茶 poppotei': '食堂と喫茶 poppotei 摩周',
+      'お食事処 味心': 'お食事処 味心 阿寒湖',
+      '民藝喫茶 Poronno': '民芸喫茶ポロンノ 阿寒湖',
+      'BAR DE PAN': 'BAR DE PAN 阿寒湖',
+      '帯広 満寿屋商店 麦音': '満寿屋商店 麦音 帯広',
+      '満寿屋商店 麦音': '満寿屋商店 麦音 帯広',
+      '豚丼之頓田': 'ぶた丼のとん田 帯広',
+      '元祖豚丼のぱんちょう': '元祖豚丼のぱんちょう 帯広',
+      '豚丼のぶたはげ 帶廣本店': '豚丼のぶたはげ 帯広本店',
+      '六花亭帶廣本店': '六花亭 帯広本店',
+      '回転寿司 根室花まる': '回転寿司 根室花まる 大同生命札幌ビル miredo店',
+      '大同生命札幌ビル miredo 店': '回転寿司 根室花まる 大同生命札幌ビル miredo店',
+      'JR 札幌站 Stellar Place 6F': '回転寿司 根室花まる JRタワーステラプレイス店',
+      'Soup Curry Suage+ 本店': 'Soup Curry Suage+ 札幌',
+      'Suage4 miredo 店': 'Soup Curry Suage4 miredo 札幌',
+      '札幌站拉麵共和國': '札幌ら～めん共和国',
+      'どんぶり茶屋': 'どんぶり茶屋 さっぽろ二条市場店',
+      '大磯 2・3 號店': '大磯 二条市場 札幌',
+      'きのとや大通公園店': 'きのとや 大通公園店 札幌',
+      '海味 はちきょう 本店': '海味 はちきょう 本店 札幌',
+      '成吉思汗 だるま（Daruma）本店': '成吉思汗だるま 本店 札幌',
+      '函館 開陽亭 すすきの総本店': '函館 開陽亭 すすきの総本店 札幌',
+      '札幌湯咖哩 lavi': 'スープカレー lavi 新千歳空港店',
+      'えびそば一幻': 'えびそば一幻 新千歳空港店',
+      '美食迴轉壽司 函太郎': 'グルメ回転寿司 函太郎 新千歳空港店',
+      'KINOTOYA': 'きのとや 新千歳空港ファクトリー店',
+      '美瑛選果': '美瑛選果 新千歳空港店'
+    };
+
+    const MAP_PLACE_REGEX = new RegExp(
+      Object.keys(MAP_PLACES)
+        .sort((a, b) => b.length - a.length)
+        .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+        .join('|'),
+      'g'
+    );
+
+    function attachMapIcons(text) {
+      if (!text || text === '—') return text;
+      return text.replace(MAP_PLACE_REGEX, match => {
+        const query = MAP_PLACES[match];
+        const url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+        return `${match}<a href="${url}" target="_blank" rel="noopener noreferrer" class="gmap-icon-link" title="在 Google Maps 查看：${query}" aria-label="在 Google Maps 查看 ${match}">${MAP_PIN_SVG}</a>`;
+      });
+    }
+
     function renderItinerary(filterDay = 'all') {
       const list = filterDay === 'all' ? DAYS : DAYS.filter(d => String(d.day) === String(filterDay));
       document.getElementById('itinerary-cards').innerHTML = list.map(d => {
@@ -988,7 +1163,7 @@
                 <div class="font-semibold text-[var(--muted-foreground)]">主要景點與收費</div>
                 ${d.spots.map(s => `
                   <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)]">
-                    <div class="flex justify-between gap-2 font-medium"><span>${s.name}</span><span class="font-mono shrink-0 text-[var(--primary)]">${s.fee}</span></div>
+                    <div class="flex justify-between gap-2 font-medium"><span>${attachMapIcons(s.name)}</span><span class="font-mono shrink-0 text-[var(--primary)]">${s.fee}</span></div>
                     <div class="text-[var(--muted-foreground)] mt-0.5">${s.note}</div>
                   </div>
                 `).join('')}
@@ -998,12 +1173,12 @@
               <div class="space-y-1.5">
                 <div class="font-semibold text-[var(--muted-foreground)]">餐飲安排與住宿</div>
                 <div class="p-2.5 rounded-lg bg-[var(--card)] border border-[var(--border)] space-y-1.5">
-                  <div class="pb-1.5 border-b border-[var(--border)] text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">早餐替代（不計入預算）：</strong>${d.meals.breakfastAlt}</div>
-                  <div><strong>午餐：</strong>${d.meals.lunch}</div>
-                  <div><strong>小食／下午茶：</strong>${d.meals.snack}</div>
-                  <div><strong>晚餐：</strong>${d.meals.dinner}</div>
+                  <div class="pb-1.5 border-b border-[var(--border)] text-[var(--muted-foreground)]"><strong class="text-[var(--foreground)]">早餐替代（不計入預算）：</strong>${attachMapIcons(d.meals.breakfastAlt)}</div>
+                  <div><strong>午餐：</strong>${attachMapIcons(d.meals.lunch)}</div>
+                  <div><strong>小食／下午茶：</strong>${attachMapIcons(d.meals.snack)}</div>
+                  <div><strong>晚餐：</strong>${attachMapIcons(d.meals.dinner)}</div>
                   <div class="pt-1.5 border-t border-[var(--border)] flex items-center justify-between gap-2">
-                    <span><strong>過夜：</strong>${d.stay}</span>
+                    <span><strong>過夜：</strong>${attachMapIcons(d.stay)}</span>
                     ${d.isOnsenDinner ? '<span class="px-2 py-0.5 rounded-full text-xs bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">一泊二食</span>' : ''}
                   </div>
                 </div>
@@ -1020,7 +1195,7 @@
       document.getElementById('attractions-table-body').innerHTML = ATTRACTIONS.map(a => `
         <tr>
           <td class="py-2 pr-3 font-mono">${a.day}</td>
-          <td class="py-2 px-3 font-medium">${a.name}</td>
+          <td class="py-2 px-3 font-medium">${attachMapIcons(a.name)}</td>
           <td class="py-2 px-3 text-[var(--muted-foreground)]">${a.note}</td>
           <td class="py-2 px-3 text-right font-mono">¥${fmt(a.pp)}</td>
           <td class="py-2 px-3 text-right font-mono">¥${fmt(a.pp * 4)}</td>
@@ -1044,13 +1219,13 @@
               <span class="font-mono font-semibold text-[var(--muted-foreground)]">${h.nights} · ${h.area}</span>
               <span class="px-2 py-0.5 rounded-full font-medium ${h.onsenDinner ? 'bg-[var(--primary)] text-[var(--primary-foreground)]' : 'border border-[var(--border)] text-[var(--muted-foreground)]'}">${h.tag}</span>
             </div>
-            <h3 class="text-sm sm:text-base font-bold">${h.name}</h3>
+            <h3 class="text-sm sm:text-base font-bold">${attachMapIcons(h.name)}</h3>
             <p class="text-xs text-[var(--muted-foreground)]">${h.highlight}</p>
             <div class="space-y-1 text-xs pt-1">
               <div><strong>建議房型：</strong>${h.room}</div>
               <div><strong>餐食方案：</strong>${h.meal}</div>
               <div><strong>七人車泊車：</strong>${h.parking}</div>
-              <div class="text-[var(--muted-foreground)]"><strong>後備酒店：</strong>${h.backup}</div>
+              <div class="text-[var(--muted-foreground)]"><strong>後備酒店：</strong>${attachMapIcons(h.backup)}</div>
             </div>
           </div>
           <div class="pt-2.5 border-t border-[var(--border)] flex items-center justify-between text-xs">
